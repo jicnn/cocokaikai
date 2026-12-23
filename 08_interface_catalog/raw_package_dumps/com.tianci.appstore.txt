@@ -1,0 +1,833 @@
+Activity Resolver Table:
+  Schemes:
+      skyview:
+        fe9d59 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppDetailActivityV2 filter 6b2f3b4
+          Action: "coocaa.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "skyview"
+          Authority: "com.coocaa.x": -1
+          Path: "PatternMatcher{LITERAL: /app/detail}"
+
+  Non-Data Actions:
+      cc.adsdk.testlinkpage:
+        c304d1e com.tianci.appstore/com.coocaa.adsdk.landing.TestLinkPage filter 2d2eeb0
+          Action: "cc.adsdk.testlinkpage"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.action.ACTION_UPGRADE_NEW_VERSION:
+        b4429ff com.tianci.appstore/com.coocaa.sdk.ccappcoverage.notification.ui.AppUpgradeDialogActivity filter 136f244
+          Action: "com.coocaa.action.ACTION_UPGRADE_NEW_VERSION"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_SPACE:
+        b0bc3cc com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.spacemgr.SpaceManagerActivity filter 2807c8b
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_SPACE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.action.installer:
+        572b615 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppInstallerActivity filter 23c1205
+          Action: "coocaa.action.installer"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_DETAIL_OLD:
+        e901d2a com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppDetailActivity filter 3f85667
+          Action: "coocaa.intent.action.APP_STORE_DETAIL_OLD"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_DOWNLOAD:
+        4bb671b com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.DownloadManagerActivity filter 69e3a11
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_DOWNLOAD"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_SETTINGS:
+        71750b8 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.settings.SettingsManagerActivity filter d1d0850
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_UPDATE:
+        5d59e91 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.UpdateManagerActivity filter 15d5e13
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_UPDATE"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.no_trans:
+        76ae1f6 com.tianci.appstore/com.coocaa.adsdk.landing.LandingNoTransActivity filter 82a5c62
+          Action: "intent.action.cc_sdk_landing.no_trans"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_GOLD:
+        39f59f7 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppStoreGoldActivity filter c809995
+          Action: "coocaa.intent.action.APP_STORE_GOLD"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_HOME:
+        44cc064 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v3.AppStoreHomeActivityV3 filter 557e2b2
+          Action: "coocaa.intent.action.APP_STORE_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_LIST:
+        8a492cd com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppListActivity filter f74cab
+          Action: "coocaa.intent.action.APP_STORE_LIST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_PUSH:
+        a5b2782 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppStoreMsgHandlerActivity filter e52597c
+          Action: "coocaa.intent.action.APP_STORE_PUSH"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_SORT:
+        f659e93 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppSortActivity filter 2fcdefa
+          Action: "coocaa.intent.action.APP_STORE_SORT"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_TEST:
+        d477ed0 com.tianci.appstore/com.coocaa.x.app.appstore3.TestActivity filter 7314a26
+          Action: "coocaa.intent.action.APP_STORE_TEST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_ZONE:
+        4f48ec9 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppZoneActivity filter 573817f
+          Action: "coocaa.intent.action.APP_STORE_ZONE"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.web:
+        81839ce com.tianci.appstore/com.coocaa.adsdk.landing.LandingWebActivity filter 6ce0f2d
+          Action: "intent.action.cc_sdk_landing.web"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ZONEPAGE_NEW:
+        4f48ec9 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppZoneActivity filter 1b0529e
+          Action: "coocaa.intent.action.ZONEPAGE_NEW"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_RANKING:
+        74190ef com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppRankingActivity filter d659720
+          Action: "coocaa.intent.action.APP_STORE_RANKING"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        8edb7fc com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppClassifyActivity filter d29d68f
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.APPCLASSIFY"
+          Category: "android.intent.category.DEFAULT"
+        42e4e85 com.tianci.appstore/.ui.SkyAppCenter filter 9e9ef08
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        38224da com.tianci.appstore/.ui.SkyAppDetailsActivity filter 79f66a1
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        44cc064 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v3.AppStoreHomeActivityV3 filter 3df7cbd
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.LEANBACK_LAUNCHER"
+        404d0b com.tianci.appstore/.appstore4.AppStore4TestActivity filter 7e14f1
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        45c57e8 com.tianci.appstore/.appstore4.RecommendTestActivity filter 37688d6
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_HOME_V1:
+        38a4e01 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v1.AppStoreHomeActivityV1 filter 5ba5c14
+          Action: "coocaa.intent.action.APP_STORE_HOME_V1"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_HOME_V2:
+        44cc064 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v3.AppStoreHomeActivityV3 filter 529f203
+          Action: "coocaa.intent.action.APP_STORE_HOME_V2"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_SPACE_LIST:
+        b6db4a6 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.spacemgr.SpaceMgrListActivity filter b70c981
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_SPACE_LIST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_DETAIL:
+        fe9d59 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppDetailActivityV2 filter 1a9f0c6
+          Action: "coocaa.intent.action.APP_STORE_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.TVPAI_HOME:
+        924aee7 com.tianci.appstore/com.coocaa.x.app.appstore3.AppStoreHomeActivity filter 9951d25
+          Action: "coocaa.intent.action.TVPAI_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_CHILD_SELECT:
+        f930a94 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppChildSelectActivity filter c7b2a38
+          Action: "coocaa.intent.action.APP_CHILD_SELECT"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_JUMPER:
+        14cc93d com.tianci.appstore/com.coocaa.x.app.appstore3.pages.jumper.AppJumperActivity filter 98c27b9
+          Action: "coocaa.intent.action.APP_STORE_JUMPER"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MYAPPS:
+        44cc064 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v3.AppStoreHomeActivityV3 filter beb2580
+          Action: "coocaa.intent.action.APP_STORE_MYAPPS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SELECT_CHILD_APP:
+        f930a94 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppChildSelectActivity filter b48b69b
+          Action: "coocaa.intent.action.SELECT_CHILD_APP"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.MYAPP_CHILD_MODEL:
+        5307532 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.MyAppChildActivity filter fcafaaa
+          Action: "coocaa.intent.action.MYAPP_CHILD_MODEL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_SEARCH:
+        35283 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppSearchActivity filter 1aacbdd
+          Action: "coocaa.intent.action.APP_STORE_SEARCH"
+          Category: "android.intent.category.DEFAULT"
+      com.tianci.appstore.detailactivity:
+        fe9d59 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppDetailActivityV2 filter bdc0887
+          Action: "com.tianci.appstore.detailactivity"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_ZONE_LIST:
+        8e03c00 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.ZoneListActivity filter b0d48d9
+          Action: "coocaa.intent.action.APP_STORE_ZONE_LIST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_HOME:
+        1c1bc39 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.managerv6.AppStoreManagerActivity filter aed9e7b
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.WITSCREEN_DETAIL:
+        3ecb27e com.tianci.appstore/com.coocaa.x.app.appstore3.pages.SmartDetailActivity filter bc51a49
+          Action: "coocaa.intent.action.WITSCREEN_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_UNINSTALL:
+        59e93df com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.UninstallManagerActivity filter 1361776
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_UNINSTALL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.INDEPENDENT_MANAGER:
+        30d182c com.tianci.appstore/com.coocaa.x.app.appstore3.pages.managerv2.IndependentManagerActivity filter d95160a
+          Action: "coocaa.intent.action.INDEPENDENT_MANAGER"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_SCANAPP:
+        7f8e2f5 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.ScanAppManagerActivity filter 1b664d
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_SCANAPP"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_SPACECLEAN_ACTION:
+        89d788a com.tianci.appstore/com.coocaa.x.app.appstore3.pages.spaceClean.SpaceCleanActivity filter 5ef625a
+          Action: "coocaa.intent.action.APP_STORE_SPACECLEAN_ACTION"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.trans:
+        a828efb com.tianci.appstore/com.coocaa.adsdk.landing.LandingTransActivity filter 7fb61f3
+          Action: "intent.action.cc_sdk_landing.trans"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_SPEEDUP:
+        2498b18 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.SpeedUpManagerActivity filter 1643502
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_SPEEDUP"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APPSTORE_PAY_HISTORY:
+        e41b971 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.PayHistoryActivity filter 6dd77fe
+          Action: "coocaa.intent.action.APPSTORE_PAY_HISTORY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_ACTIVE_CENTER:
+        6e29356 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.ActiveCenterActivity filter 9c45352
+          Action: "coocaa.intent.action.APP_STORE_ACTIVE_CENTER"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_ACTIVE_DETAIL:
+        1e11fd7 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.ActiveDetailActivity filter d66a623
+          Action: "coocaa.intent.action.APP_STORE_ACTIVE_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APPCLASSIFY:
+        8edb7fc com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppClassifyActivity filter d29d68f
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.APPCLASSIFY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_SHUTDOWN_UPGRADE:
+        bd840c4 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.shutdownupgrade.ShutdownUpgradeActivity filter cbe8675
+          Action: "coocaa.intent.action.APP_SHUTDOWN_UPGRADE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.UNINSTALL:
+        b0bc3cc com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.spacemgr.SpaceManagerActivity filter 5299168
+          Action: "coocaa.intent.action.UNINSTALL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SMART_DETAIL_REAL:
+        3ecb27e com.tianci.appstore/com.coocaa.x.app.appstore3.pages.SmartDetailActivity filter e649f4e
+          Action: "coocaa.intent.action.SMART_DETAIL_REAL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE4_HOME:
+        a677bad com.tianci.appstore/.appstore4.pages.home.AppStore4HomeActivity filter 2ada757
+          Action: "coocaa.intent.action.APP_STORE4_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SMART_DETAIL:
+        a8c8ee2 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.SmartInstallActivity filter db5c86f
+          Action: "coocaa.intent.action.SMART_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ZONEPAGE:
+        62de273 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.AppZoneShellActivity filter add054c
+          Action: "coocaa.intent.action.ZONEPAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APPSTORE_TAG_SET:
+        47aa530 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.tagset.TagSetActivity filter 34fab5f
+          Action: "coocaa.intent.action.APPSTORE_TAG_SET"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_BACKGROUND:
+        9ad25a9 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.BackgroundManagerActivity filter 1d4b1e4
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_BACKGROUND"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_MANAGE_ABOUTUS:
+        9e8b72e com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.AboutUSActivity filter a722177
+          Action: "coocaa.intent.action.APP_STORE_MANAGE_ABOUTUS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.GAME_CENTER_HOME:
+        924aee7 com.tianci.appstore/com.coocaa.x.app.appstore3.AppStoreHomeActivity filter bca1d1c
+          Action: "coocaa.intent.action.GAME_CENTER_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_SMARTBILLBOARD:
+        b7a32cf com.tianci.appstore/com.coocaa.x.app.appstore3.pages.smartbillboard.SmartBillboardActivity filter 99d19ac
+          Action: "coocaa.intent.action.APP_STORE_SMARTBILLBOARD"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_STORE_START_INTERRUPT_ACTION:
+        99ce45c com.tianci.appstore/com.coocaa.x.app.appstore3.pages.home.v3.appinterrupt.AppInterruptActivity filter b982498
+          Action: "coocaa.intent.action.APP_STORE_START_INTERRUPT_ACTION"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.coocaa.appstore.broadcast.action.StartUpReceiver:
+        897365 com.tianci.appstore/com.coocaa.x.app.appstore3.startup.StartUpReceiver filter 492dfd8
+          Action: "com.coocaa.appstore.broadcast.action.StartUpReceiver"
+      com.coocaaa.ACTION.SERVER_HOST.CLEAR:
+        cd183a com.tianci.appstore/com.coocaa.server.v2.broadcast.UpdateServerReceiver filter 54591ee
+          Action: "com.coocaaa.ACTION.SERVER_HOST.CLEAR"
+      litepush_msg_action:
+        b912ceb com.tianci.appstore/com.coocaa.x.app.appstore3.stub.msgbox.MsgBoxStub$PushBroastCastReceiver filter bcd4f31
+          Action: "litepush_msg_action"
+      com.skyworth.broadcast.screensound.open:
+        141ea48 com.tianci.appstore/com.coocaa.x.app.appstore3.receiver.DeviceStatusReceiver filter 4ad3da2
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+      litepush_msg_pushid:
+        b912ceb com.tianci.appstore/com.coocaa.x.app.appstore3.stub.msgbox.MsgBoxStub$PushBroastCastReceiver filter 571d616
+          Action: "litepush_msg_pushid"
+      coocaa.intent.broadcast.screensaver.start:
+        a22e0e1 com.tianci.appstore/com.coocaa.x.app.appstore3.receiver.ScreenSaverReceiver filter 3d6ca33
+          Action: "coocaa.intent.broadcast.screensaver.start"
+          Action: "coocaa.intent.broadcast.screensaver.destroy"
+      coocaa.intent.broadcast.screensaver.destroy:
+        a22e0e1 com.tianci.appstore/com.coocaa.x.app.appstore3.receiver.ScreenSaverReceiver filter 3d6ca33
+          Action: "coocaa.intent.broadcast.screensaver.start"
+          Action: "coocaa.intent.broadcast.screensaver.destroy"
+      com.coocaa.appstore.broadcast.action.SERVICE_START_UP:
+        647e06 com.tianci.appstore/com.coocaa.x.app.appstore3.ServiceStartupReceiver filter bb70b97
+          Action: "com.coocaa.appstore.broadcast.action.SERVICE_START_UP"
+      com.coocaa.appstore.broadcast.action.APP_BUS:
+        7d3acc7 com.tianci.appstore/com.coocaa.x.app.appstore3.externalapi.AppBusReceiver filter 276ad6d
+          Action: "com.coocaa.appstore.broadcast.action.APP_BUS"
+      android.intent.action.BOOT_COMPLETED.TC:
+        caf62f4 com.tianci.appstore/com.coocaa.x.serivce.lite.receiver.bootCompleteReceiver filter a81d1f0
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=-120, mOrder=0, mHasPartialTypes=false
+      android.intent.action.BOOT_COMPLETED:
+        38baa1d com.tianci.appstore/com.coocaa.x.app.appstore3.BootCompleteReceiver filter fd3ebb
+          Action: "android.intent.action.BOOT_COMPLETED"
+          mPriority=-120, mOrder=0, mHasPartialTypes=false
+        caf62f4 com.tianci.appstore/com.coocaa.x.serivce.lite.receiver.bootCompleteReceiver filter a81d1f0
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=-120, mOrder=0, mHasPartialTypes=false
+      com.skyworth.broadcast.screensound.close:
+        141ea48 com.tianci.appstore/com.coocaa.x.app.appstore3.receiver.DeviceStatusReceiver filter 4ad3da2
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+      com.coocaa.action.ACTION_UPGRADE_SHOW_DIALOG:
+        fba7492 com.tianci.appstore/com.coocaa.sdk.ccappcoverage.notification.broadcast.ShowDialogBroadcastReceiver filter 6ddb369
+          Action: "com.coocaa.action.ACTION_UPGRADE_SHOW_DIALOG"
+      com.coocaa.appstore.action.START_APP_DOWNLOAD:
+        cd44e63 com.tianci.appstore/com.coocaa.x.app.appstore3.StartAppDownloadReceiver filter 422184
+          Action: "com.coocaa.appstore.action.START_APP_DOWNLOAD"
+      com.skyworth.broadcast.standby.quick.resume:
+        caf62f4 com.tianci.appstore/com.coocaa.x.serivce.lite.receiver.bootCompleteReceiver filter a81d1f0
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=-120, mOrder=0, mHasPartialTypes=false
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.skyworth.vipclub.action.START_VIPSERVICE:
+        9d9ba60 com.tianci.appstore/com.skyworth.vipclub.core.VipService filter 66a0ec
+          Action: "com.skyworth.vipclub.action.START_VIPSERVICE"
+      com.coocaa.x.service.lite.custom_action.UNINSTALL_PACKAGE:
+        ebdcb19 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteService filter 8eeb8c0
+          Action: "com.coocaa.x.service.lite.custom_action"
+          Action: "com.coocaa.x.service.lite.custom_action.INSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.UNINSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.START_COMPONENT"
+      coocaa.intent.action.APP_DOWNLOAD_SERVICE:
+        90747de com.tianci.appstore/com.coocaa.x.app.appstore3.intentservice.AppDownloadSrevice filter a8b8ccb
+          Action: "coocaa.intent.action.APP_DOWNLOAD_SERVICE"
+      com.coocaa.x.downloadmanager:
+        3b36dbf com.tianci.appstore/com.coocaa.x.app.appstore3.downloadmanager.ManagerService filter 632c766
+          Action: "com.coocaa.x.downloadmanager"
+      com.coocaa.x.service.lite:
+        ebdcb19 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteService filter 8feca43
+          Action: "com.coocaa.x.service.lite"
+      coocaa.intent.action.APP_INSTALL_RESOLVE:
+        f901c8c com.tianci.appstore/com.coocaa.x.app.libs.pages.installresolve.InstallFailedResolveSrevice filter 113f3f2
+          Action: "coocaa.intent.action.APP_INSTALL_RESOLVE"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.x.service.lite.custom_action:
+        ebdcb19 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteService filter 8eeb8c0
+          Action: "com.coocaa.x.service.lite.custom_action"
+          Action: "com.coocaa.x.service.lite.custom_action.INSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.UNINSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.START_COMPONENT"
+      com.coocaa.os.controlcenter.APP_INFO:
+        956ffd5 com.tianci.appstore/com.coocaa.x.app.appstore3.externalapi.AppService filter 52f3b54
+          Action: "com.coocaa.os.controlcenter.APP_INFO"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ccpush:
+        fbc03ea com.tianci.appstore/com.coocaa.x.app.appstore3.stub.msgbox.ccpush.PushMsgIntentService filter 280afd
+          Action: "coocaa.intent.action.ccpush"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.APP_GRANT_PERMISSION:
+        d3b26db com.tianci.appstore/com.coocaa.x.app.appstore3.intentservice.AppGrantPermissionSrevice filter b442aa7
+          Action: "coocaa.intent.action.APP_GRANT_PERMISSION"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.x.service.lite.custom_action.START_COMPONENT:
+        ebdcb19 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteService filter 8eeb8c0
+          Action: "com.coocaa.x.service.lite.custom_action"
+          Action: "com.coocaa.x.service.lite.custom_action.INSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.UNINSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.START_COMPONENT"
+      coocaa.intent.action.THIRD_APP_SILENTINSTALL:
+        687578 com.tianci.appstore/com.coocaa.x.app.appstore3.intentservice.ThirdSilentDownloadSrevice filter 252fca8
+          Action: "coocaa.intent.action.THIRD_APP_SILENTINSTALL"
+      com.coocaa.x.service.lite.custom_action.INSTALL_PACKAGE:
+        ebdcb19 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteService filter 8eeb8c0
+          Action: "com.coocaa.x.service.lite.custom_action"
+          Action: "com.coocaa.x.service.lite.custom_action.INSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.UNINSTALL_PACKAGE"
+          Action: "com.coocaa.x.service.lite.custom_action.START_COMPONENT"
+      coocaa.intent.action.BACKGROUND_SERVICE:
+        314c451 com.tianci.appstore/com.coocaa.x.app.appstore3.pages.manager.bgdownload.BackgroundDownloadService filter 8778b9a
+          Action: "coocaa.intent.action.BACKGROUND_SERVICE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.ad.sdk.proxy:
+        b4e74b6 com.tianci.appstore/com.coocaa.adsdk.view.store.AdStoreService filter 81a0f4a
+          Action: "coocaa.intent.ad.sdk.proxy"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.THIRD_BATCH_DOWNLOADER:
+        2bb55b7 com.tianci.appstore/com.coocaa.x.app.appstore3.intentservice.ThirdBatchDownloadSrevice filter 840f3c1
+          Action: "coocaa.intent.action.THIRD_BATCH_DOWNLOADER"
+      coocaa.intent.action.AppstoreCrossProcessEntry:
+        6b7124 com.tianci.appstore/com.coocaa.x.serivce.lite.XLiteServiceCrossProcessEntry filter e6f59f9
+          Action: "coocaa.intent.action.AppstoreCrossProcessEntry"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.push.PUSH:
+        10548d com.tianci.appstore/com.coocaa.x.serivce.lite.push.AppStorePush_new filter d39c79f
+          Action: "com.coocaa.push.PUSH"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.os.idmanager.service:
+        2c52642 com.tianci.appstore/com.coocaa.os.idmanager.service.IdManagerService filter 3429cb5
+          Action: "com.coocaa.os.idmanager.service"
+      swaiotos.intent.action.channel.iot.SSCLIENT:
+        8a59653 com.tianci.appstore/com.coocaa.x.serivce.lite.iotchannel.MyClientService filter 2695d3e
+          Action: "swaiotos.intent.action.channel.iot.SSCLIENT"
+          Category: "swaiotos.intent.category.channel.iot.SSCLIENT"
+
+Provider Resolver Table:
+  Non-Data Actions:
+      coocaa.intent.action.provider.CC_X:
+        9807b90 com.tianci.appstore/com.coocaa.x.app.appstore3.provider.export.AppStore3Provider filter abf90bc
+          Action: "coocaa.intent.action.provider.CC_X"
+      coocaa.intent.action.provider.CC_DB:
+        2baac89 com.tianci.appstore/com.coocaa.x.provider.db.DatabaseProvider filter f121845
+          Action: "coocaa.intent.action.provider.CC_DB"
+
+Registered ContentProviders:
+  com.tianci.appstore/com.coocaa.x.app.appstore3.provider.MyContentProvider:
+    Provider{503648e com.tianci.appstore/com.coocaa.x.app.appstore3.provider.MyContentProvider}
+  com.tianci.appstore/com.coocaa.x.app.appstore3.provider.export.AppStore3Provider:
+    Provider{9807b90 com.tianci.appstore/com.coocaa.x.app.appstore3.provider.export.AppStore3Provider}
+  com.tianci.appstore/com.therouter.InnerTheRouterContentProvider:
+    Provider{ee944af com.tianci.appstore/com.therouter.InnerTheRouterContentProvider}
+  com.tianci.appstore/com.coocaa.adsdk.view.helper.AdFileProvider:
+    Provider{a99c0bc com.tianci.appstore/com.coocaa.adsdk.view.helper.AdFileProvider}
+  com.tianci.appstore/com.coocaa.x.provider.db.DatabaseProvider:
+    Provider{2baac89 com.tianci.appstore/com.coocaa.x.provider.db.DatabaseProvider}
+  com.tianci.appstore/com.coocaa.os.idmanager.service.provider.SystemContentProvider:
+    Provider{9988845 com.tianci.appstore/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+
+ContentProvider Authorities:
+  [com.tianci.appstore.therouter.TheRouteContentProvider]:
+    Provider{ee944af com.tianci.appstore/com.therouter.InnerTheRouterContentProvider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+  [com.tianci.appstore.adFileProvider]:
+    Provider{a99c0bc com.tianci.appstore/com.coocaa.adsdk.view.helper.AdFileProvider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+  [com.tianci.appstore.idmanager.service.provider]:
+    Provider{9988845 com.tianci.appstore/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+  [com.tianci.appstore.provider.db]:
+    Provider{2baac89 com.tianci.appstore/com.coocaa.x.provider.db.DatabaseProvider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+  [com.tianci.appstore]:
+    Provider{503648e com.tianci.appstore/com.coocaa.x.app.appstore3.provider.MyContentProvider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+  [com.tianci.appstore.provider.x]:
+    Provider{9807b90 com.tianci.appstore/com.coocaa.x.app.appstore3.provider.export.AppStore3Provider}
+      applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+
+Key Set Manager:
+  [com.tianci.appstore]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.tianci.appstore] (d7035bd):
+    userId=1000
+    sharedUser=SharedUserSetting{5d3bc6c android.uid.system/1000}
+    pkg=Package{b0f7ccb com.tianci.appstore}
+    codePath=/system/app/SkyAppStore
+    resourcePath=/system/app/SkyAppStore
+    legacyNativeLibraryDir=/system/app/SkyAppStore/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=623031715 minSdk=17 targetSdk=23
+    versionName=6.2.3.031715[CC]
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{9d53b9a com.tianci.appstore}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    privateFlags=[ DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.appstore
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{da02ca8 version:3, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    declared permissions:
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature
+    requested permissions:
+      android.permission.RECEIVE_BOOT_COMPLETED
+      com.coocaa.teenmode.permission.READ_BLACKLIST_PROVIDER
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.INTERNET
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.FORCE_STOP_PACKAGES
+      android.permission.GET_TASKS
+      android.permission.DELETE_PACKAGES
+      android.permission.INSTALL_PACKAGES
+      android.permission.MOVE_PACKAGE
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.INSTALL_PACKAGES_SKY
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.GET_PACKAGE_SIZE
+      android.permission.FOREGROUND_SERVICE
+      android.permission.MANAGE_EXTERNAL_STORAGE
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.DELETE_CACHE_FILES
+      android.permission.CLEAR_APP_CACHE
+      android.permission.READ_LOGS
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.WAKE_LOCK
+      android.permission.READ_PHONE_STATE
+      android.permission.BROADCAST_PACKAGE_ADDED
+      android.permission.BROADCAST_PACKAGE_CHANGED
+      android.permission.BROADCAST_PACKAGE_INSTALL
+      android.permission.BROADCAST_PACKAGE_REPLACED
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.REPLACE_EXISTING_PACKAGE
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      com.coocaa.ad.okb.Read
+      com.coocaa.ad.sdktrack.Read
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=-4294966731 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      disabledComponents:
+        com.bytedance.applog.migrate.MigrateDetectorActivity
+
+Shared users:
+  SharedUser [android.uid.system] (5d3bc6c):
+    userId=1000
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[3002, 1023, 3003, 3001, 3007, 1004, 2002, 1007, 3006]
+      runtime permissions:
+        android.permission.READ_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true
+        android.permission.RECEIVE_WAP_PUSH: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.BODY_SENSORS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_MMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true
+        android.permission.ACCESS_COARSE_LOCATION: granted=true
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CAMERA: granted=true
+        android.permission.WRITE_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.USE_SIP: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CELL_BROADCASTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        com.android.voicemail.permission.ADD_VOICEMAIL: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.tianci.appstore]
+    path: /system/app/SkyAppStore/SkyAppStore.apk
+      arm: [status=quicken] [reason=first-boot]
+
+
+Compiler stats:
+  [com.tianci.appstore]
+    (No recorded stats)

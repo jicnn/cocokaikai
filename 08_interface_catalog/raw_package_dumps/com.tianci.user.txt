@@ -1,0 +1,809 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      account.setting.scanning:
+        98e8038 com.tianci.user/com.coocaa.user.setting.ui.secure.ScanningActivity filter 58b7cd
+          Action: "account.setting.scanning"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.group.adapter:
+        dd811 com.tianci.user/com.coocaa.user.group.GroupAdapterActivity filter fa5e6ff
+          Action: "coocaa.intent.action.group"
+          Action: "coocaa.intent.action.group.adapter"
+          Action: "coocaa.intent.action.group.switch_role"
+          Action: "coocaa.intent.action.group.manager"
+          Category: "android.intent.category.DEFAULT"
+      account.setting.adapt:
+        be05d76 com.tianci.user/.setting.SettingAdaptActivity filter 6d8d259
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.ACCOUNT_ADAPT_FOR_SETTING"
+          Action: "account.setting.adapt"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.group:
+        a45ef77 com.tianci.user/com.coocaa.user.setting.ui.group.GroupActivity filter c8959b8
+          Action: "account.setting.group"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.order:
+        bc767e4 com.tianci.user/com.coocaa.user.setting.ui.OrderActivity filter 8acb93
+          Action: "account.setting.order"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.group.manager:
+        3e6e44d com.tianci.user/com.coocaa.user.setting.ui.group.GroupManagerActivity filter dbb6f7
+          Action: "account.setting.group.manager"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.group:
+        dd811 com.tianci.user/com.coocaa.user.group.GroupAdapterActivity filter fa5e6ff
+          Action: "coocaa.intent.action.group"
+          Action: "coocaa.intent.action.group.adapter"
+          Action: "coocaa.intent.action.group.switch_role"
+          Action: "coocaa.intent.action.group.manager"
+          Category: "android.intent.category.DEFAULT"
+      android.settings.ADD_ACCOUNT_SETTINGS:
+        36cdb02 com.tianci.user/com.coocaa.user.ui.AccountActivity filter 49c7632
+          Action: "account.native"
+          Action: "android.intent.action.MAIN"
+          Action: "android.settings.ADD_ACCOUNT_SETTINGS"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure.cancel_fail:
+        5a00c13 com.tianci.user/com.coocaa.user.setting.ui.secure.CancelFailActivity filter a0c8def
+          Action: "account.setting.secure.cancel_fail"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.gitv.login:
+        2851e50 com.tianci.user/com.coocaa.user.ui.gitv.GiTvLoginActivity filter 6da7139
+          Action: "account.gitv.login"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.GITV_LOGIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.ui.test:
+        3ca7849 com.tianci.user/com.coocaa.user.setting.test.MainActivity filter 44603c9
+          Action: "account.ui.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      android.intent.action.MAIN:
+        be05d76 com.tianci.user/.setting.SettingAdaptActivity filter 6d8d259
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.ACCOUNT_ADAPT_FOR_SETTING"
+          Action: "account.setting.adapt"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        f51a54e com.tianci.user/.ui.VipTestActivity filter 43ede1e
+          Action: "account.test"
+          Action: "com.tianci.user.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        e75566f com.tianci.user/com.coocaa.user.setting.ui.SettingActivity filter e3f3ccc
+          Action: "account.setting.main"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+        125cf7c com.tianci.user/com.coocaa.user.setting.ui.info.InfoActivity filter 73b3b15
+          Action: "account.setting.info"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        8395005 com.tianci.user/com.coocaa.user.setting.ui.info.DateActivity filter 776be2a
+          Action: "account.setting.info.date"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        fa6c85a com.tianci.user/com.coocaa.user.setting.ui.group.GroupAdaptActivity filter 9fbf41b
+          Action: "account.setting.group.adapt"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        a45ef77 com.tianci.user/com.coocaa.user.setting.ui.group.GroupActivity filter c8959b8
+          Action: "account.setting.group"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        aaaea8b com.tianci.user/com.coocaa.user.setting.ui.group.NameActivity filter c217391
+          Action: "account.setting.name"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        be6768 com.tianci.user/com.coocaa.user.setting.ui.group.GroupVipActivity filter e9a92f6
+          Action: "account.setting.group.vip"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        3e6e44d com.tianci.user/com.coocaa.user.setting.ui.group.GroupManagerActivity filter dbb6f7
+          Action: "account.setting.group.manager"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        703e781 com.tianci.user/com.coocaa.user.setting.ui.device.DeviceActivity filter 9565964
+          Action: "account.setting.device"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        98e8038 com.tianci.user/com.coocaa.user.setting.ui.secure.ScanningActivity filter 58b7cd
+          Action: "account.setting.scanning"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        bf91026 com.tianci.user/com.coocaa.user.setting.ui.secure.SecureActivity filter 354e882
+          Action: "account.setting.secure"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        bc767e4 com.tianci.user/com.coocaa.user.setting.ui.OrderActivity filter 8acb93
+          Action: "account.setting.order"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        f5ba467 com.tianci.user/com.coocaa.user.setting.test.GroupTestActivity filter bd1a7d0
+          Action: "account.group.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        3ca7849 com.tianci.user/com.coocaa.user.setting.test.MainActivity filter 44603c9
+          Action: "account.ui.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        4c69214 com.tianci.user/com.coocaa.user.setting.ui.secure.CancelNoticeActivity filter d6d0ace
+          Action: "account.setting.secure.cancel_notice"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        5a00c13 com.tianci.user/com.coocaa.user.setting.ui.secure.CancelFailActivity filter a0c8def
+          Action: "account.setting.secure.cancel_fail"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        8867abd com.tianci.user/com.coocaa.user.setting.ui.secure.RecoverListActivity filter 7170fc
+          Action: "account.setting.secure.recover"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        5d608b2 com.tianci.user/com.coocaa.user.setting.ui.secure.SyncAppActivity filter fa21385
+          Action: "account.setting.secure.ACCOUNT_SYNC_APP"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        e742003 com.tianci.user/com.coocaa.user.setting.ui.secure.AuthorizedListActivity filter 7d305da
+          Action: "account.setting.secure.authorized"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        e84bb80 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayMainActivity filter 13e1a0b
+          Action: "help_pay_main"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        4a505b9 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayListActivity filter 2f56301
+          Action: "help_pay_list"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_LIST"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        817fdfe com.tianci.user/com.coocaa.user.helppay.ui.HelpPayPromptActivity filter a6ba5a6
+          Action: "help_pay_prompt"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_PROMPT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        20eb95f com.tianci.user/com.coocaa.user.helppay.ui.HelpPayQrActivity filter b24be7
+          Action: "help_pay_qr"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_QR"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        b3a0fac com.tianci.user/com.coocaa.user.helppay.ui.HelpPayEditActivity filter ab4e394
+          Action: "help_pay_edit"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_EDIT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        3874475 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayTestActivity filter 4d42e3d
+          Action: "help_pay_test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        36cdb02 com.tianci.user/com.coocaa.user.ui.AccountActivity filter 49c7632
+          Action: "account.native"
+          Action: "android.intent.action.MAIN"
+          Action: "android.settings.ADD_ACCOUNT_SETTINGS"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        ef1fc0a com.tianci.user/com.coocaa.user.ui.ResumeAccountActivity filter f4dbf83
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.RESUME_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        18f8c7b com.tianci.user/com.coocaa.user.ui.PromptActivity filter 6c6a500
+          Action: "account.prompt"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+        2851e50 com.tianci.user/com.coocaa.user.ui.gitv.GiTvLoginActivity filter 6da7139
+          Action: "account.gitv.login"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.GITV_LOGIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.HELP_PAY_QR:
+        20eb95f com.tianci.user/com.coocaa.user.helppay.ui.HelpPayQrActivity filter b24be7
+          Action: "help_pay_qr"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_QR"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.group.adapt:
+        fa6c85a com.tianci.user/com.coocaa.user.setting.ui.group.GroupAdaptActivity filter 9fbf41b
+          Action: "account.setting.group.adapt"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure.ACCOUNT_SYNC_APP:
+        5d608b2 com.tianci.user/com.coocaa.user.setting.ui.secure.SyncAppActivity filter fa21385
+          Action: "account.setting.secure.ACCOUNT_SYNC_APP"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.ACCOUNT_ADAPT_FOR_SETTING:
+        be05d76 com.tianci.user/.setting.SettingAdaptActivity filter 6d8d259
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.ACCOUNT_ADAPT_FOR_SETTING"
+          Action: "account.setting.adapt"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.device:
+        703e781 com.tianci.user/com.coocaa.user.setting.ui.device.DeviceActivity filter 9565964
+          Action: "account.setting.device"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.info.date:
+        8395005 com.tianci.user/com.coocaa.user.setting.ui.info.DateActivity filter 776be2a
+          Action: "account.setting.info.date"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure.recover:
+        8867abd com.tianci.user/com.coocaa.user.setting.ui.secure.RecoverListActivity filter 7170fc
+          Action: "account.setting.secure.recover"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.HELP_PAY_EDIT:
+        b3a0fac com.tianci.user/com.coocaa.user.helppay.ui.HelpPayEditActivity filter ab4e394
+          Action: "help_pay_edit"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_EDIT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.HELP_PAY_LIST:
+        4a505b9 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayListActivity filter 2f56301
+          Action: "help_pay_list"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_LIST"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.HELP_PAY_MAIN:
+        e84bb80 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayMainActivity filter 13e1a0b
+          Action: "help_pay_main"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.ADD_ACCOUNT_SETTINGS:
+        36cdb02 com.tianci.user/com.coocaa.user.ui.AccountActivity filter 49c7632
+          Action: "account.native"
+          Action: "android.intent.action.MAIN"
+          Action: "android.settings.ADD_ACCOUNT_SETTINGS"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_edit:
+        b3a0fac com.tianci.user/com.coocaa.user.helppay.ui.HelpPayEditActivity filter ab4e394
+          Action: "help_pay_edit"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_EDIT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_list:
+        4a505b9 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayListActivity filter 2f56301
+          Action: "help_pay_list"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_LIST"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_main:
+        e84bb80 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayMainActivity filter 13e1a0b
+          Action: "help_pay_main"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.RESUME_ACCOUNT_SETTINGS:
+        ef1fc0a com.tianci.user/com.coocaa.user.ui.ResumeAccountActivity filter f4dbf83
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.RESUME_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_test:
+        3874475 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayTestActivity filter 4d42e3d
+          Action: "help_pay_test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure:
+        bf91026 com.tianci.user/com.coocaa.user.setting.ui.secure.SecureActivity filter 354e882
+          Action: "account.setting.secure"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.GITV_LOGIN:
+        2851e50 com.tianci.user/com.coocaa.user.ui.gitv.GiTvLoginActivity filter 6da7139
+          Action: "account.gitv.login"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.GITV_LOGIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure.cancel_notice:
+        4c69214 com.tianci.user/com.coocaa.user.setting.ui.secure.CancelNoticeActivity filter d6d0ace
+          Action: "account.setting.secure.cancel_notice"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.group.manager:
+        dd811 com.tianci.user/com.coocaa.user.group.GroupAdapterActivity filter fa5e6ff
+          Action: "coocaa.intent.action.group"
+          Action: "coocaa.intent.action.group.adapter"
+          Action: "coocaa.intent.action.group.switch_role"
+          Action: "coocaa.intent.action.group.manager"
+          Category: "android.intent.category.DEFAULT"
+      account.native:
+        36cdb02 com.tianci.user/com.coocaa.user.ui.AccountActivity filter 49c7632
+          Action: "account.native"
+          Action: "android.intent.action.MAIN"
+          Action: "android.settings.ADD_ACCOUNT_SETTINGS"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.prompt:
+        18f8c7b com.tianci.user/com.coocaa.user.ui.PromptActivity filter 6c6a500
+          Action: "account.prompt"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      com.tianci.user.test:
+        f51a54e com.tianci.user/.ui.VipTestActivity filter 43ede1e
+          Action: "account.test"
+          Action: "com.tianci.user.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+      account.group.test:
+        f5ba467 com.tianci.user/com.coocaa.user.setting.test.GroupTestActivity filter bd1a7d0
+          Action: "account.group.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      com.skyworth.setting.action.HOOK_SETTINGS:
+        e84bb80 com.tianci.user/com.coocaa.user.helppay.ui.HelpPayMainActivity filter 2e2a0e8
+          Action: "com.skyworth.setting.action.HOOK_SETTINGS"
+      coocaa.intent.action.group.switch_role:
+        dd811 com.tianci.user/com.coocaa.user.group.GroupAdapterActivity filter fa5e6ff
+          Action: "coocaa.intent.action.group"
+          Action: "coocaa.intent.action.group.adapter"
+          Action: "coocaa.intent.action.group.switch_role"
+          Action: "coocaa.intent.action.group.manager"
+          Category: "android.intent.category.DEFAULT"
+      account.test:
+        f51a54e com.tianci.user/.ui.VipTestActivity filter 43ede1e
+          Action: "account.test"
+          Action: "com.tianci.user.test"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+      account.setting.group.vip:
+        be6768 com.tianci.user/com.coocaa.user.setting.ui.group.GroupVipActivity filter e9a92f6
+          Action: "account.setting.group.vip"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_qr:
+        20eb95f com.tianci.user/com.coocaa.user.helppay.ui.HelpPayQrActivity filter b24be7
+          Action: "help_pay_qr"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_QR"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.HELP_PAY_PROMPT:
+        817fdfe com.tianci.user/com.coocaa.user.helppay.ui.HelpPayPromptActivity filter a6ba5a6
+          Action: "help_pay_prompt"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_PROMPT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.info:
+        125cf7c com.tianci.user/com.coocaa.user.setting.ui.info.InfoActivity filter 73b3b15
+          Action: "account.setting.info"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.main:
+        e75566f com.tianci.user/com.coocaa.user.setting.ui.SettingActivity filter e3f3ccc
+          Action: "account.setting.main"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+      account.setting.name:
+        aaaea8b com.tianci.user/com.coocaa.user.setting.ui.group.NameActivity filter c217391
+          Action: "account.setting.name"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      account.setting.secure.authorized:
+        e742003 com.tianci.user/com.coocaa.user.setting.ui.secure.AuthorizedListActivity filter 7d305da
+          Action: "account.setting.secure.authorized"
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      help_pay_prompt:
+        817fdfe com.tianci.user/com.coocaa.user.helppay.ui.HelpPayPromptActivity filter a6ba5a6
+          Action: "help_pay_prompt"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HELP_PAY_PROMPT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+
+Receiver Resolver Table:
+  Schemes:
+      package:
+        90e7a98 com.tianci.user/com.coocaa.user.ui.AppInstallReceiver filter 5f5b3a3
+          Action: "android.intent.action.PACKAGE_ADDED"
+          Action: "android.intent.action.PACKAGE_REMOVED"
+          Scheme: "package"
+
+  Non-Data Actions:
+      com.coocaa.push.BC.MSG:
+        e14b2f1 com.tianci.user/.push.PushMsgReceiver filter d1926d2
+          Action: "com.coocaa.push.BC.REG"
+          Action: "com.coocaa.push.BC.MSG"
+          Action: "com.coocaa.action.SWITCH_SOURCE_OVER"
+      com.coocaa.push.BC.REG:
+        e14b2f1 com.tianci.user/.push.PushMsgReceiver filter d1926d2
+          Action: "com.coocaa.push.BC.REG"
+          Action: "com.coocaa.push.BC.MSG"
+          Action: "com.coocaa.action.SWITCH_SOURCE_OVER"
+      com.coocaaa.ACTION.SERVER_HOST.CLEAR:
+        4bbced6 com.tianci.user/com.coocaa.server.v2.broadcast.UpdateServerReceiver filter 96b56a0
+          Action: "com.coocaaa.ACTION.SERVER_HOST.CLEAR"
+      com.skyworth.broadcast.recovery.start:
+        c807557 com.tianci.user/.BCReceiver filter c708c46
+          Action: "com.skyworth.broadcast.recovery.start"
+      com.skyworth.broadcast.screensound.open:
+        ebca844 com.tianci.user/.broadcast.BootReceiver filter 2b3bb34
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+      android.intent.action.TIME_SET:
+        a308d2d com.tianci.user/.broadcast.SetTimeReceiver filter 7c8bd5d
+          Action: "android.intent.action.TIME_SET"
+      android.intent.action.BOOT_COMPLETED:
+        ebca844 com.tianci.user/.broadcast.BootReceiver filter acd3e07
+          Action: "android.intent.action.BOOT_COMPLETED"
+          mPriority=-60, mOrder=0, mHasPartialTypes=false
+      com.coocaa.action.SWITCH_SOURCE_OVER:
+        e14b2f1 com.tianci.user/.push.PushMsgReceiver filter d1926d2
+          Action: "com.coocaa.push.BC.REG"
+          Action: "com.coocaa.push.BC.MSG"
+          Action: "com.coocaa.action.SWITCH_SOURCE_OVER"
+      com.skyworth.broadcast.standby.quick.resume:
+        ebca844 com.tianci.user/.broadcast.BootReceiver filter 2b3bb34
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+
+Service Resolver Table:
+  Non-Data Actions:
+      swaiotos.useer.pad.SYNC_ACCOUNT:
+        f7e0262 com.tianci.user/.sync.SyncAccountService filter ec53e88
+          Action: "swaiotos.useer.pad.SYNC_ACCOUNT"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.user.refresh_access_token:
+        72d0ff3 com.tianci.user/.UserService filter 28c27a
+          Action: "com.tianci.user"
+          Action: "coocaa.intent.user.refresh_access_token"
+          Category: "android.intent.category.DEFAULT"
+      com.tianci.user:
+        72d0ff3 com.tianci.user/.UserService filter 28c27a
+          Action: "com.tianci.user"
+          Action: "coocaa.intent.user.refresh_access_token"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.push.PUSH:
+        1fe04b0 com.tianci.user/.push.UserPushService filter f82a2b
+          Action: "com.coocaa.push.PUSH"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.os.idmanager.service:
+        eb5cf29 com.tianci.user/com.coocaa.os.idmanager.service.IdManagerService filter 8394021
+          Action: "com.coocaa.os.idmanager.service"
+
+Permissions:
+  Permission [com.tianci.user.permission.WRITE_PROTOCOL] (b3de2ae):
+    sourcePackage=com.tianci.user
+    uid=10022 gids=null type=0 prot=signature
+    perm=Permission{4feb84f com.tianci.user.permission.WRITE_PROTOCOL}
+    packageSetting=PackageSetting{8b6bbdc com.tianci.user/10022}
+
+Permissions:
+  Permission [com.tianci.user.permission.WRITE_CONTENT] (b3334e5):
+    sourcePackage=com.tianci.user
+    uid=10022 gids=null type=0 prot=signature|privileged
+    perm=Permission{d097bba com.tianci.user.permission.WRITE_CONTENT}
+    packageSetting=PackageSetting{8b6bbdc com.tianci.user/10022}
+
+Registered ContentProviders:
+  com.tianci.user/.UserProvider:
+    Provider{c988a6b com.tianci.user/.UserProvider}
+  com.tianci.user/com.therouter.InnerTheRouterContentProvider:
+    Provider{e1b9c8 com.tianci.user/com.therouter.InnerTheRouterContentProvider}
+  com.tianci.user/com.coocaa.sdk.protocol.ProtocolProvider:
+    Provider{f673a61 com.tianci.user/com.coocaa.sdk.protocol.ProtocolProvider}
+  com.tianci.user/androidx.startup.InitializationProvider:
+    Provider{ac39986 com.tianci.user/androidx.startup.InitializationProvider}
+  com.tianci.user/com.coocaa.os.idmanager.service.provider.SystemContentProvider:
+    Provider{1b36247 com.tianci.user/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+
+ContentProvider Authorities:
+  [com.tianci.user.therouter.TheRouteContentProvider]:
+    Provider{e1b9c8 com.tianci.user/com.therouter.InnerTheRouterContentProvider}
+      applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+  [com.tianci.user.androidx-startup]:
+    Provider{ac39986 com.tianci.user/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+  [com.tianci.user.ProtocolProvider]:
+    Provider{f673a61 com.tianci.user/com.coocaa.sdk.protocol.ProtocolProvider}
+      applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+  [com.tianci.user.idmanager.service.provider]:
+    Provider{1b36247 com.tianci.user/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+      applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+  [com.tianci.user.UserProvider]:
+    Provider{c988a6b com.tianci.user/.UserProvider}
+      applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+
+Key Set Manager:
+  [com.tianci.user]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.tianci.user] (8b6bbdc):
+    userId=10022
+    pkg=Package{e7c1b9d com.tianci.user}
+    codePath=/data/app/com.tianci.user-3XGUNrECVKaX4Ukzf28jGg==
+    resourcePath=/data/app/com.tianci.user-3XGUNrECVKaX4Ukzf28jGg==
+    legacyNativeLibraryDir=/data/app/com.tianci.user-3XGUNrECVKaX4Ukzf28jGg==/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=5000026 minSdk=17 targetSdk=23
+    versionName=V5.0.26(rel_2609071128)
+    splits=[base]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{b3caa74 com.tianci.user}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    privateFlags=[ DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.user
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2026-09-26 16:09:45
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2026-09-26 16:09:45
+    installerPackageName=com.tianci.appstore
+    signatures=PackageSignatures{3afc812 version:2, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    declared permissions:
+      com.tianci.user.permission.WRITE_CONTENT: prot=signature|privileged, INSTALLED
+      com.tianci.user.permission.WRITE_PROTOCOL: prot=signature, INSTALLED
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature
+    requested permissions:
+      com.coocaa.os.manager.permission.WRITE_PROTOCOL
+      com.coocaa.permission.PUBLIC_PROTOCOL
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.GET_TASKS
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.INTERNET
+      android.permission.READ_PHONE_STATE
+      swaiot.permission.RECEIVE_ACTIVATION_ID
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.FOREGROUND_SERVICE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      com.tianci.user.permission.READ_CONTENT
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.HDMI_CEC
+      android.permission.WRITE_SECURE_SETTINGS
+    install permissions:
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+    User 0: ceDataInode=-4294966784 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+      disabledComponents:
+        com.tianci.user.broadcast.SetTimeReceiver
+        com.bytedance.applog.migrate.MigrateDetectorActivity
+      enabledComponents:
+        com.coocaa.user.ui.AppInstallReceiver
+        com.tianci.user.broadcast.BootReceiver
+
+Hidden system packages:
+  Package [com.tianci.user] (b9dbe3):
+    userId=10022
+    pkg=Package{4b3f9e0 com.tianci.user}
+    codePath=/system/app/SkyUserService
+    resourcePath=/system/app/SkyUserService
+    legacyNativeLibraryDir=/system/app/SkyUserService/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=4340003 minSdk=17 targetSdk=23
+    versionName=4.34.3(rel_2505061702)
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{a03d499 com.tianci.user}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.user
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{5be535e version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      com.tianci.user.permission.WRITE_CONTENT: prot=signature|privileged
+      com.tianci.user.permission.WRITE_PROTOCOL: prot=signature
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature
+    requested permissions:
+      com.coocaa.os.manager.permission.WRITE_PROTOCOL
+      com.coocaa.permission.PUBLIC_PROTOCOL
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.GET_TASKS
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.INTERNET
+      android.permission.READ_PHONE_STATE
+      swaiot.permission.RECEIVE_ACTIVATION_ID
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.ACCESS_NETWORK_STATE
+      com.tianci.user.permission.READ_CONTENT
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+    install permissions:
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.tianci.user]
+    path: /data/app/com.tianci.user-3XGUNrECVKaX4Ukzf28jGg==/base.apk
+      arm: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [com.tianci.user]
+    (No recorded stats)

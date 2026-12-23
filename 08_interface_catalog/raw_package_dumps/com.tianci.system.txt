@@ -1,0 +1,503 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      com.skyworth.system.usb.UsbDebug:
+        18e85e com.tianci.system/com.tianci.uiservice.UsbDebuggingActivity filter e0b2a36
+          Action: "com.skyworth.system.usb.UsbDebug"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.CorrectionActivity:
+        81bc43f com.tianci.system/.autoCorrection.CorrectionActivity filter a01cef8
+          Action: "android.intent.CorrectionActivity"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        157f10c com.tianci.system/.SystemActivity filter 33ede0c
+          Action: "android.intent.action.MAIN"
+        92b7a55 com.tianci.system/com.tianci.launcher.ShellLauncher filter 2b46355
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.HOME.TC"
+        9872c6a com.tianci.system/com.coocaa.dataer.api.TestActivity filter d619d37
+          Action: "android.intent.action.MAIN"
+      android.intent.AutoCorrection:
+        212655b com.tianci.system/.autoCorrection.AutoCorrActivity filter 963f65b
+          Action: "android.intent.AutoCorrection"
+          Category: "android.intent.category.DEFAULT"
+      android.settings.SYSTEM_UPGRADE.forceSS:
+        c1911f8 com.tianci.system/com.tianci.loader.ui.ForceUpgradeActivity filter 5d0616a
+          Action: "android.settings.SYSTEM_UPGRADE.forceSS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.rc.bt.onekey.ss:
+        7f666d1 com.tianci.system/.fullbt.rc.RcFullBtOneKeyActivitySS filter ba4dfd1
+          Action: "coocaa.intent.rc.bt.onekey.ss"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.coocaa.push.BC.MSG:
+        de3a536 com.tianci.system/com.tianci.loader.handler.PushMessageHandler filter 526a212
+          Action: "com.coocaa.push.BC.MSG"
+          Action: "com.coocaa.push.BC.REG"
+      com.coocaa.push.BC.REG:
+        de3a536 com.tianci.system/com.tianci.loader.handler.PushMessageHandler filter 526a212
+          Action: "com.coocaa.push.BC.MSG"
+          Action: "com.coocaa.push.BC.REG"
+      com.bajintech.assistant.receiver.ModeSettingReceiver:
+        407fc37 com.tianci.system/.tcfunction.BaJinModeChangeFunction filter 2c0ade3
+          Action: "com.bajintech.assistant.receiver.ModeSettingReceiver"
+      com.coocaaa.ACTION.SERVER_HOST.CLEAR:
+        fc955a4 com.tianci.system/com.coocaa.server.v2.broadcast.UpdateServerReceiver filter c8cd5e
+          Action: "com.coocaaa.ACTION.SERVER_HOST.CLEAR"
+      com.skyworth.broadcast.bluetooth.rc:
+        1a99f0d com.tianci.system/.tcfunction.TCBtRcConnectedFunction filter e911447
+          Action: "com.skyworth.broadcast.bluetooth.rc"
+      com.creative.sxfi.control.ACTION_ACTIVE_HEADPHONE_CHANGED:
+        4bcdec2 com.tianci.system/.tcfunction.SXFIHModeChangeFunction filter 19763e0
+          Action: "com.creative.sxfi.control.ACTION_ACTIVE_HEADPHONE_CHANGED"
+      com.skyworth.broadcast.guide.notify_finish:
+        c5624d3 com.tianci.system/.tcfunction.StartingUpGuideFunction filter 67e1d9d
+          Action: "com.skyworth.broadcast.guide.notify_start"
+          Action: "com.skyworth.broadcast.guide.notify_finish"
+      sky.action.skydebugtoolrunfinish:
+        e182810 com.tianci.system/.tcfunction.TCUsbDebugFunction filter 629e3c8
+          Action: "sky.action.skydebugtoolrunfinish"
+      com.coocaa.strategy.refresh:
+        8de1f09 com.tianci.system/com.coocaa.dataer.analytics.broadcast.RefreshStrategyBroadcastReceiver filter 8c6453f
+          Action: "com.coocaa.strategy.refresh"
+      sky.action.dream.poweroff.timeout:
+        dfe250e com.tianci.system/.tcfunction.PowerOffTimeOutFunction filter ddd7474
+          Action: "sky.action.dream.poweroff.timeout"
+      sky.action.dream.startSkyDream:
+        b543b2f com.tianci.system/.tcfunction.ScreenSaverReceiver filter d23f699
+          Action: "sky.action.dream.startSkyDream"
+          Action: "skyworth.action.dream.startSkyDream"
+      sky.action.SuperSound.Removed:
+        23fb53c com.tianci.system/.tcfunction.TCSuperSoundRemovedFunction filter 2a0d386
+          Action: "sky.action.SuperSound.Removed"
+      sky.action.SuperSound.Mounted:
+        6c0a2c5 com.tianci.system/.tcfunction.TCSuperSoundMountedFunction filter 7ed1c61
+          Action: "sky.action.SuperSound.Mounted"
+      skyworth.action.dream.startSkyDream:
+        b543b2f com.tianci.system/.tcfunction.ScreenSaverReceiver filter d23f699
+          Action: "sky.action.dream.startSkyDream"
+          Action: "skyworth.action.dream.startSkyDream"
+      com.skyworth.broadcast.guide.notify_start:
+        c5624d3 com.tianci.system/.tcfunction.StartingUpGuideFunction filter 67e1d9d
+          Action: "com.skyworth.broadcast.guide.notify_start"
+          Action: "com.skyworth.broadcast.guide.notify_finish"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.skyworth.multimodel.NOTIFY:
+        afb841a com.tianci.system/com.tianci.multimodel.service.MultiModelService filter a9f1c6b
+          Action: "com.skyworth.multimodel.NOTIFY"
+      com.tianci.system:
+        5735b4b com.tianci.system/.SystemService filter fa715ba
+          Action: "com.tianci.system"
+
+Registered ContentProviders:
+  com.tianci.system/com.tianci.provider.SystemContentProvider:
+    Provider{ef0e928 com.tianci.system/com.tianci.provider.SystemContentProvider}
+  com.tianci.system/com.skyworth.tv.provider.provider.SysTVContentProvider:
+    Provider{8da641 com.tianci.system/com.skyworth.tv.provider.provider.SysTVContentProvider}
+  com.tianci.system/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider:
+    Provider{c3dc7e6 com.tianci.system/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider}
+  com.tianci.system/androidx.startup.InitializationProvider:
+    Provider{b1a6127 com.tianci.system/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.skyworth.tv.provider]:
+    Provider{8da641 com.tianci.system/com.skyworth.tv.provider.provider.SysTVContentProvider}
+      applicationInfo=ApplicationInfo{eff6fd4 com.tianci.system}
+  [com.tianci.system.androidx-startup]:
+    Provider{b1a6127 com.tianci.system/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{eff6fd4 com.tianci.system}
+  [com.tianci.provider]:
+    Provider{ef0e928 com.tianci.system/com.tianci.provider.SystemContentProvider}
+      applicationInfo=ApplicationInfo{eff6fd4 com.tianci.system}
+  [com.tianci.system.SensorsDataContentProvider]:
+    Provider{c3dc7e6 com.tianci.system/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider}
+      applicationInfo=ApplicationInfo{eff6fd4 com.tianci.system}
+
+Key Set Manager:
+  [com.tianci.system]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.tianci.system] (71c1738):
+    userId=1000
+    sharedUser=SharedUserSetting{5d3bc6c android.uid.system/1000}
+    pkg=Package{8cd657d com.tianci.system}
+    codePath=/system/app/SkySystemService
+    resourcePath=/system/app/SkySystemService
+    legacyNativeLibraryDir=/system/app/SkySystemService/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=9040108 minSdk=19 targetSdk=28
+    versionName=9.4.108.2025121810
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{eff6fd4 com.tianci.system}
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.system
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{e7c72 version:3, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    requested permissions:
+      com.mstar.permission.RW_TV_DATA
+      com.mstar.android.permissionn.ACCESS_TV_DATA
+      android.permission.WRITE_SETTINGS
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.OVERRIDE_WIFI_CONFIG
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.INTERNET
+      android.permission.SET_TIME_ZONE
+      android.permission.SET_TIME
+      android.permission.CHANGE_CONFIGURATION
+      android.permission.READ_LOGS
+      android.permission.MANAGE_USB
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.STATUS_BAR_SERVICE
+      android.permission.STATUS_BAR
+      android.permission.EXPAND_STATUS_BAR
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.Manifest.permission.DEVICE_POWER
+      android.permission.CLEAR_APP_CACHE
+      android.permission.CLEAR_APP_USER_DATA
+      android.permission.DELETE_CACHE_FILES
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.FORCE_STOP_PACKAGES
+      android.permission.GET_TASKS
+      android.permission.CAMERA
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.DIAGNOSTIC
+      android.permission.READ_PHONE_STATE
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      android.permission.WAKE_LOCK
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.NETWORK_SETTINGS
+      com.android.alarm.permission.SET_ALARM
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.BLUETOOTH_SCAN
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=-4294966956 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+
+Shared users:
+  SharedUser [android.uid.system] (5d3bc6c):
+    userId=1000
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[3002, 1023, 3003, 3001, 3007, 1004, 2002, 1007, 3006]
+      runtime permissions:
+        android.permission.READ_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true
+        android.permission.RECEIVE_WAP_PUSH: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.BODY_SENSORS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_MMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true
+        android.permission.ACCESS_COARSE_LOCATION: granted=true
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CAMERA: granted=true
+        android.permission.WRITE_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.USE_SIP: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CELL_BROADCASTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        com.android.voicemail.permission.ADD_VOICEMAIL: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.tianci.system]
+    path: /system/app/SkySystemService/SkySystemService.apk
+      arm: [status=quicken] [reason=first-boot]
+
+
+Compiler stats:
+  [com.tianci.system]
+    (No recorded stats)

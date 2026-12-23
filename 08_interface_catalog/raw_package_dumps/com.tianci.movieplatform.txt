@@ -1,0 +1,1912 @@
+Activity Resolver Table:
+  Schemes:
+      therouter:
+        3f7eba7 com.tianci.movieplatform/com.ccos.cooui.movieplatform.RouteActivity filter c112a93
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "therouter"
+          Authority: "com.tianci.movieplatform": -1
+
+  Non-Data Actions:
+      coocaa.intent.action.SEGMENT_TOPIC:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.FILTER:
+        5fc33fd com.tianci.movieplatform/com.ccos.cooui.homepage.moviefilter.FilterActivity filter 4a9de83
+          Action: "coocaa.intent.action.FILTER"
+          Action: "coocaa.intent.movie.list"
+          Category: "android.intent.category.DEFAULT"
+      cc.adsdk.testlinkpage:
+        6e768f2 com.tianci.movieplatform/com.coocaa.adsdk.landing.TestLinkPage filter 84cdff2
+          Action: "cc.adsdk.testlinkpage"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME_SPECIAL_TOPIC:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.CATEGORY:
+        fad9b43 com.tianci.movieplatform/com.ccos.cooui.homepage.tabsort.CategoryActivity filter 78f6e73
+          Action: "com.ccos.cooui.action.CATEGORY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.player.local:
+        b0bb5c0 com.tianci.movieplatform/com.coocaa.userui.login.VipPlayerLocalAccountActivity filter 60c88cb
+          Action: "coocaa.intent.category.player.local"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.player.login:
+        7dd12f9 com.tianci.movieplatform/com.coocaa.userui.login.PlayerLoginActivity filter 5aef79a
+          Action: "coocaa.intent.category.player.login"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.ai.alarm.ALARM_ACTIVITY:
+        a7f223e com.tianci.movieplatform/com.ccos.aios.voice.alarm.AlarmActivity filter 570f0b6
+          Action: "com.coocaa.ai.alarm.ALARM_ACTIVITY"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.SEARCH:
+        e84a89f com.tianci.movieplatform/com.ccos.cooui.search.SearchActivity filter dfa561d
+          Action: "com.ccos.cooui.action.SEARCH"
+          Action: "com.ccos.cooui.action.SEARCH_CHILD"
+          Action: "coocaa.intent.movie.search"
+          Action: "coocaa.intent.global.search"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.history_edu:
+        3d66dec com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.HistoryActivity filter f8d6382
+          Action: "coocaa.intent.movie.history"
+          Action: "coocaa.intent.movie.history_edu"
+          Action: "coocaa.intent.movie.collect"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.detailinfo:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.DEFAULTTABSETTING:
+        c47244a com.tianci.movieplatform/com.ccos.cooui.homepage.tabsort.deftab.DefaultTabSettingActivity filter 8f2a718
+          Action: "coocaa.intent.action.DEFAULTTABSETTING"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.detailvideo.aigc:
+        2952fbb com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.AigcFeedVideoActivity filter c600959
+          Action: "coocaa.intent.movie.detailvideo.aigc"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.VIPHISTORY_PAGE:
+        3b27cd8 com.tianci.movieplatform/com.ccos.cooui.homepage.vip.VIPHistoryActivity filter 402e694
+          Action: "coocaa.intent.action.VIPHISTORY_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.no_trans:
+        c192831 com.tianci.movieplatform/com.coocaa.adsdk.landing.LandingNoTransActivity filter 5cb4754
+          Action: "intent.action.cc_sdk_landing.no_trans"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.videorecommend:
+        7db3b16 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.VideoRecommendActivity filter 36ce1d2
+          Action: "coocaa.intent.aigc.videorecommend"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.album:
+        d5d0c97 com.tianci.movieplatform/com.ccos.cooui.shortmusic.album.AlbumActivity filter 1c643de
+          Action: "coocaa.intent.action.album"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.guide:
+        e3e8e84 com.tianci.movieplatform/com.ccos.cooui.guide.GuideStartActivity filter e791a9
+          Action: "coocaa.intent.action.guide"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SEGMENT_REC:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.BANNED_MANAGE:
+        e27166d com.tianci.movieplatform/com.ccos.cooui.child.banned.BannedManageActivity filter 9cf9178
+          Action: "coocaa.intent.action.BANNED_MANAGE"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.ai.alarm.TEST_ACTIVITY:
+        4c7f2a2 com.tianci.movieplatform/com.ccos.aios.voice.alarm.TestActivity filter 683b051
+          Action: "com.coocaa.ai.alarm.TEST_ACTIVITY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.history:
+        3d66dec com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.HistoryActivity filter f8d6382
+          Action: "coocaa.intent.movie.history"
+          Action: "coocaa.intent.movie.history_edu"
+          Action: "coocaa.intent.movie.collect"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.explore_music:
+        5bdb33 com.tianci.movieplatform/com.ccos.cooui.shortmusic.ShortMusicActivity filter c695660
+          Action: "coocaa.intent.action.explore_music"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.collect:
+        3d66dec com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.HistoryActivity filter f8d6382
+          Action: "coocaa.intent.movie.history"
+          Action: "coocaa.intent.movie.history_edu"
+          Action: "coocaa.intent.movie.collect"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.explore_video:
+        580ef0 com.tianci.movieplatform/com.ccos.cooui.shortvideo2.ShortVideoActivity filter fb0da63
+          Action: "coocaa.intent.action.explore_video"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.web:
+        7abac69 com.tianci.movieplatform/com.coocaa.adsdk.landing.LandingWebActivity filter 3d8e6a7
+          Action: "intent.action.cc_sdk_landing.web"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.filter.list:
+        4d696ee com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.AigcFilterListActivity filter b93491e
+          Action: "coocaa.intent.aigc.list.anime"
+          Action: "coocaa.intent.aigc.filter.list"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.gift:
+        b6ef78f com.tianci.movieplatform/com.coocaa.vippay.SkyPayGiftActivity filter f284d24
+          Action: "coocaa.intent.vip.gift"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.test:
+        5472a1c com.tianci.movieplatform/com.coocaa.vippay.MainActivity filter 2936242
+          Action: "coocaa.intent.vip.test"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ELDER_HOME:
+        bc9a625 com.tianci.movieplatform/com.ccos.cooui.movieplatform.ElderMainActivity filter 188fac9
+          Action: "coocaa.intent.action.ELDER_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.my_center.activity.explain:
+        b1933fa com.tianci.movieplatform/com.ccos.cooui.homepage.taskcenter.PropertyExplanationActivity filter b42348a
+          Action: "coocaa.intent.action.my_center.activity.explain"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        4ed7dab com.tianci.movieplatform/com.ccos.cooui.movieplatform.MainActivity filter efa1ad0
+          Action: "coocaa.intent.movie.home"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HOME_MAIN"
+          Action: "coocaa.intent.action.HOME"
+          Category: "android.intent.category.HOME.CC"
+          Category: "android.intent.category.HOME.CC_MAIN"
+          Category: "android.intent.category.DEFAULT"
+        2aacc08 com.tianci.movieplatform/com.tianci.player.OuterPlayerActivity filter 418d43a
+          Action: "android.intent.action.MAIN"
+        3137fa1 com.tianci.movieplatform/com.coocaa.aigc.home.home.rootpage.HomeActivity filter 9bf78c7
+          Action: "android.intent.action.MAIN"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+        7b695c6 com.tianci.movieplatform/com.coocaa.userui.login.LoginActivity filter 979608e
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_FLOAT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.ORDER_INFO:
+        7844987 com.tianci.movieplatform/com.ccos.cooui.shopping.order.info.OrderInfoActivity filter 26a0648
+          Action: "coocaa.intent.action.ORDER_INFO"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ORDER_LIST:
+        724a0b4 com.tianci.movieplatform/com.ccos.cooui.shopping.order.OrderActivity filter e1838eb
+          Action: "coocaa.intent.action.ORDER_LIST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.AIOS_MY:
+        2c774dd com.tianci.movieplatform/com.ccos.cooui.homepage.aios.account.AigcAccountCenterActivity filter 94b30a6
+          Action: "coocaa.intent.action.AIOS_MY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.CHILD_APP_PAGE:
+        4764852 com.tianci.movieplatform/com.ccos.cooui.child.app.ChildAppActivity filter 59d32db
+          Action: "coocaa.intent.action.CHILD_APP_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ADD_ACCOUNT_FLOAT:
+        7b695c6 com.tianci.movieplatform/com.coocaa.userui.login.LoginActivity filter 979608e
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.ADD_ACCOUNT_FLOAT"
+          Category: "android.intent.category.DEFAULT"
+          Category: "coocaa.intent.category.MYAPP_DISMISS"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+      coocaa.intent.action.ANSWER_PAGE:
+        1d1f723 com.tianci.movieplatform/com.ccos.cooui.child.page.answer.AnswerPageActivity filter b6ebfea
+          Action: "coocaa.intent.action.ANSWER_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.OFFLINE:
+        7c51420 com.tianci.movieplatform/com.coocaa.userui.login.LoginOfflineActivity filter fed90af
+          Action: "coocaa.intent.category.OFFLINE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.singer:
+        bcb81d9 com.tianci.movieplatform/com.ccos.cooui.shortmusic.singer.SingerActivity filter f6b3719
+          Action: "coocaa.intent.action.singer"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.list.news:
+        e0c979e com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.NewsActivity filter c9652a3
+          Action: "coocaa.intent.aigc.list.news"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.movieplatform.action.COMMON_ROUTER_ACTIVITY:
+        3c2e27f com.tianci.movieplatform/com.coocaa.aios.component.router.ui.RouterActivity filter d0648a8
+          Action: "com.coocaa.movieplatform.action.COMMON_ROUTER_ACTIVITY"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.LEVEL_GROWTH_PAGE:
+        837524c com.tianci.movieplatform/com.ccos.cooui.homepage.level.GrowthRecordActivity filter c21dfdf
+          Action: "coocaa.intent.action.LEVEL_GROWTH_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME_MAIN:
+        4ed7dab com.tianci.movieplatform/com.ccos.cooui.movieplatform.MainActivity filter efa1ad0
+          Action: "coocaa.intent.movie.home"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HOME_MAIN"
+          Action: "coocaa.intent.action.HOME"
+          Category: "android.intent.category.HOME.CC"
+          Category: "android.intent.category.HOME.CC_MAIN"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ad_activity:
+        d696295 com.tianci.movieplatform/com.ccos.cooui.homepage.ad.front.AdActivity filter 78b0ef5
+          Action: "coocaa.intent.action.ad_activity"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME.CHILD.PARENT_SETTING:
+        6268faa com.tianci.movieplatform/com.ccos.cooui.child.setting.ParentSettingActivity filter 56f2bd5
+          Action: "coocaa.intent.action.HOME.CHILD.PARENT_SETTING"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.localaccount:
+        5ad279b com.tianci.movieplatform/com.coocaa.userui.login.VipLocalAccountActivity filter 213b445
+          Action: "coocaa.intent.category.localaccount"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.CHILD_TOPIC:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.history.detail:
+        9ad4738 com.tianci.movieplatform/com.ccos.cooui.history.detail.HistoryDetailActivity filter 141b092
+          Action: "coocaa.intent.history.detail"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME:
+        4ed7dab com.tianci.movieplatform/com.ccos.cooui.movieplatform.MainActivity filter efa1ad0
+          Action: "coocaa.intent.movie.home"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HOME_MAIN"
+          Action: "coocaa.intent.action.HOME"
+          Category: "android.intent.category.HOME.CC"
+          Category: "android.intent.category.HOME.CC_MAIN"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.GOODS_DETAIL:
+        7ca9311 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.GoodsDetailActivity filter d51590b
+          Action: "coocaa.intent.action.GOODS_DETAIL"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.intent.action.TVLIVE_ONESTOP_START:
+        a35fc76 com.tianci.movieplatform/com.coocaa.softsignalsource.activity.OneKeyLiveDirectActivity filter d2f1790
+          Action: "com.coocaa.intent.action.TVLIVE_ONESTOP_START"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.home.news_feed:
+        52ca277 com.tianci.movieplatform/com.coocaa.aigc.newsfeed.NewsFeedActivity filter 5ccb9bf
+          Action: "coocaa.intent.aigc.home.news_feed"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.home:
+        3137fa1 com.tianci.movieplatform/com.coocaa.aigc.home.home.rootpage.HomeActivity filter 2affa06
+          Action: "coocaa.intent.aigc.home"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SEGMENT_MORE:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.RECALL_SETTING:
+        c8b9ee4 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.recalltvsource.setting.RecallSettingActivity filter 5170f56
+          Action: "coocaa.intent.action.RECALL_SETTING"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.home.musiclist:
+        a344f4d com.tianci.movieplatform/com.coocaa.aigc.home.home.page.MusicListActivity filter e3d3ef4
+          Action: "coocaa.intent.aigc.home.musiclist"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.cast:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.home:
+        4ed7dab com.tianci.movieplatform/com.ccos.cooui.movieplatform.MainActivity filter efa1ad0
+          Action: "coocaa.intent.movie.home"
+          Action: "android.intent.action.MAIN"
+          Action: "coocaa.intent.action.HOME_MAIN"
+          Action: "coocaa.intent.action.HOME"
+          Category: "android.intent.category.HOME.CC"
+          Category: "android.intent.category.HOME.CC_MAIN"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.list:
+        5fc33fd com.tianci.movieplatform/com.ccos.cooui.homepage.moviefilter.FilterActivity filter 4a9de83
+          Action: "coocaa.intent.action.FILTER"
+          Action: "coocaa.intent.movie.list"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.live:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.my_center.activity.task:
+        afd6a02 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.TaskCenterActivity filter 6a25f7
+          Action: "coocaa.intent.action.my_center.activity.task"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.OFFLINE_HOME:
+        3beef13 com.tianci.movieplatform/com.coocaa.userui.login.LoginHomeOfflineActivity filter 961cbc
+          Action: "coocaa.intent.category.OFFLINE_HOME"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.VIPCENTER_PAGE:
+        d5c550 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.VIPCenterActivity filter 67a845d
+          Action: "coocaa.intent.action.VIPCENTER_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.newplayer.live:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.gift.login:
+        9039349 com.tianci.movieplatform/com.coocaa.vippay.SkyPayGiftLoginActivity filter d3221b7
+          Action: "coocaa.intent.vip.gift.login"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.SOURCE_DIALOG:
+        dc244e com.tianci.movieplatform/com.ccos.cooui.homepage.tvsource.SourceDialogActivity filter 43a7ae7
+          Action: "coocaa.intent.action.SOURCE_DIALOG"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.third:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.detailvideo:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter 93175ff
+          Action: "coocaa.intent.movie.detailvideo"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.VIDEOCOLLECTION:
+        31f696f com.tianci.movieplatform/com.plugin.activity.ui.activity.mixvideo.VideoCollectActivity filter d74f366
+          Action: "com.ccos.cooui.action.VIDEOCOLLECTION"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.search:
+        e84a89f com.tianci.movieplatform/com.ccos.cooui.search.SearchActivity filter dfa561d
+          Action: "com.ccos.cooui.action.SEARCH"
+          Action: "com.ccos.cooui.action.SEARCH_CHILD"
+          Action: "coocaa.intent.movie.search"
+          Action: "coocaa.intent.global.search"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.detailvideo.child:
+        159e67c com.tianci.movieplatform/com.ccos.cooui.detail.ChildDetailVideoActivity filter efe9f65
+          Action: "coocaa.intent.movie.detailvideo.child"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.newplayer:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.priority:
+        7691b05 com.tianci.movieplatform/com.ccos.cooui.homepage.personal.bestie.movie.MoviePrioritySortActivity filter bab4130
+          Action: "coocaa.intent.movie.priority"
+          Category: "android.intent.category.DEFAULT"
+      intent.action.cc_sdk_landing.trans:
+        8da375a com.tianci.movieplatform/com.coocaa.adsdk.landing.LandingTransActivity filter 64126fd
+          Action: "intent.action.cc_sdk_landing.trans"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.movie.collectlist:
+        b632d8b com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.AigcMovieCollectListActivity filter 92e13fc
+          Action: "coocaa.intent.aigc.movie.collectlist"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME_RANK_TOPIC:
+        59cee68 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.RankingTopicActivity filter e8a3ecd
+          Action: "coocaa.intent.action.HOME_RANK_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.speech.videolist:
+        e56281 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.AigcSpeechVideoActivity filter 119dcef
+          Action: "coocaa.intent.aigc.speech.videolist"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.detailvideo.elderly:
+        6746f26 com.tianci.movieplatform/com.ccos.cooui.detail.ElderlyDetailActivity filter 93b405c
+          Action: "coocaa.intent.movie.detailvideo.elderly"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.global.search:
+        e84a89f com.tianci.movieplatform/com.ccos.cooui.search.SearchActivity filter dfa561d
+          Action: "com.ccos.cooui.action.SEARCH"
+          Action: "com.ccos.cooui.action.SEARCH_CHILD"
+          Action: "coocaa.intent.movie.search"
+          Action: "coocaa.intent.global.search"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.CHILD:
+        6d51767 com.tianci.movieplatform/com.ccos.cooui.movieplatform.child.ChildMainActivity filter 43235ce
+          Action: "com.ccos.cooui.action.CHILD"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.softsignalsource.action.SOFT_SIGNAL_TV_CONFIG:
+        6868914 com.tianci.movieplatform/com.coocaa.softsignalsource.activity.TvConfigActivity filter 1bd2253
+          Action: "com.coocaa.softsignalsource.action.SOFT_SIGNAL_TV_CONFIG"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.WELFARE_CENTER_PAGE:
+        e84a5bd com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.WelfareCenterActivity filter 8b15df6
+          Action: "coocaa.intent.action.WELFARE_CENTER_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.findpage:
+        62857b2 com.tianci.movieplatform/com.ccos.cooui.detail.FindVideoActivity filter f687ecf
+          Action: "coocaa.intent.movie.findpage"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.expanded:
+        f91c303 com.tianci.movieplatform/com.coocaa.vippay.ExpandedActivity filter 982008d
+          Action: "coocaa.intent.vip.expanded"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.competition:
+        1cd2280 com.tianci.movieplatform/com.ccos.cooui.competition.ComPetitionListActivity filter f9b1889
+          Action: "coocaa.intent.movie.competition"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.RECALL_VIDEOLIST:
+        3dae0b9 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.recalltvsource.videopage.RecallVideolistActivity filter 401ebd7
+          Action: "coocaa.intent.action.RECALL_VIDEOLIST"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME_BG_SELECT:
+        cc03cfe com.tianci.movieplatform/com.ccos.cooui.homepage.background.HomeBgSelectActivity filter d3fe0da
+          Action: "coocaa.intent.action.HOME_BG_SELECT"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.SEARCH_CHILD:
+        e84a89f com.tianci.movieplatform/com.ccos.cooui.search.SearchActivity filter dfa561d
+          Action: "com.ccos.cooui.action.SEARCH"
+          Action: "com.ccos.cooui.action.SEARCH_CHILD"
+          Action: "coocaa.intent.movie.search"
+          Action: "coocaa.intent.global.search"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.MY:
+        ae38c5f com.tianci.movieplatform/com.ccos.cooui.homepage.account.AccountPageActivity filter 8c03a01
+          Action: "coocaa.intent.action.MY"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.movieplatform.action.COMMON_ROUTER_ACTIVITY_TSL:
+        821e6ac com.tianci.movieplatform/com.coocaa.aios.component.router.ui.RouterActivityTranslucent filter fc04fc1
+          Action: "com.coocaa.movieplatform.action.COMMON_ROUTER_ACTIVITY_TSL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.LEVEL_CENTER_PAGE:
+        fbfcf75 com.tianci.movieplatform/com.ccos.cooui.homepage.level.LevelCenterActivity filter 87dae7e
+          Action: "coocaa.intent.action.LEVEL_CENTER_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.center.card:
+        f5f2b0a com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.MovieVipCardActivity filter 6788a91
+          Action: "coocaa.intent.vip.center.card"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.center.play:
+        e5e8f7b com.tianci.movieplatform/com.ccos.cooui.movieplatform.SkyPlayPayCenterActivity filter 2026cb8
+          Action: "coocaa.intent.vip.center.play"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.VIPINTRODUCE_PAGE:
+        21cc198 com.tianci.movieplatform/com.ccos.cooui.homepage.vip.VipIntroduceActivity filter 1f5753d
+          Action: "coocaa.intent.action.VIPINTRODUCE_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.category.VIP_TIP:
+        ccaedf1 com.tianci.movieplatform/com.ccos.cooui.common.VipTipActivity filter 17d788c
+          Action: "coocaa.intent.category.VIP_TIP"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.esports_fullscreen:
+        4cedd6 com.tianci.movieplatform/com.ccos.cooui.detail.DetailVideoActivity filter 2b0b32e
+          Action: "coocaa.intent.movie.esports_live"
+          Action: "coocaa.intent.movie.esports_fullscreen"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.MIXVIDEO:
+        abca857 com.tianci.movieplatform/com.ccos.cooui.homepage.mixVideo.MixVideoActivity filter c9327ad
+          Action: "com.ccos.cooui.action.MIXVIDEO"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.HOME_COMMON_LIST:
+        4866854 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SpecialTopicActivity filter 8cd9c64
+          Action: "coocaa.intent.action.HOME_COMMON_LIST"
+          Action: "coocaa.intent.action.HOME_SPECIAL_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_TOPIC"
+          Action: "coocaa.intent.action.SEGMENT_REC"
+          Action: "coocaa.intent.action.SEGMENT_MORE"
+          Action: "coocaa.intent.action.CHILD_TOPIC"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.list.anime:
+        4d696ee com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.AigcFilterListActivity filter b93491e
+          Action: "coocaa.intent.aigc.list.anime"
+          Action: "coocaa.intent.aigc.filter.list"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.list.child:
+        7e85f44 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.VideoChildListActivity filter 64109a0
+          Action: "coocaa.intent.aigc.list.child"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.aigc.home.dockedit:
+        d8f782d com.tianci.movieplatform/com.coocaa.aigc.home.home.dockedit.DockEditActivity filter 8becce1
+          Action: "coocaa.intent.aigc.home.dockedit"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.GIFTHISTORY:
+        c821162 com.tianci.movieplatform/com.ccos.cooui.homepage.personal.gift.GiftHistoryActivity filter 2caa571
+          Action: "coocaa.intent.action.GIFTHISTORY"
+          Category: "android.intent.category.DEFAULT"
+      com.ccos.cooui.action.SHORTMOVIE:
+        87972f3 com.tianci.movieplatform/com.ccos.cooui.homepage.shortmovie.ShortMovieActivity filter d8ccae2
+          Action: "com.ccos.cooui.action.SHORTMOVIE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.LicenseCenter:
+        7ae2bb0 com.tianci.movieplatform/com.ccos.cooui.homepage.personal.license.LicenseCenterActivity filter 9f71cc4
+          Action: "coocaa.intent.action.LicenseCenter"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.PERSONAL_SETTING:
+        986a29 com.tianci.movieplatform/com.ccos.cooui.homepage.setting.PersonalSettingActivity filter 21c742c
+          Action: "coocaa.intent.action.PERSONAL_SETTING"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.TABMANAGER:
+        5f3e1ae com.tianci.movieplatform/com.ccos.cooui.homepage.tabsort.manage.TabManageActivity filter 3ee9afb
+          Action: "coocaa.intent.action.TABMANAGER"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.newplayer.video:
+        852e5b5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.DetailVideoActivity filter e3d1fcc
+          Action: "coocaa.intent.movie.third"
+          Action: "coocaa.intent.movie.newplayer"
+          Action: "coocaa.intent.movie.detailinfo"
+          Action: "coocaa.intent.newplayer.video"
+          Action: "coocaa.intent.newplayer.live"
+          Action: "coocaa.intent.movie.live"
+          Action: "coocaa.intent.movie.cast"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.esports_live:
+        4cedd6 com.tianci.movieplatform/com.ccos.cooui.detail.DetailVideoActivity filter 2b0b32e
+          Action: "coocaa.intent.movie.esports_live"
+          Action: "coocaa.intent.movie.esports_fullscreen"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.center.single:
+        22e4b4f com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SkySinglePayCenterActivity filter 231731b
+          Action: "coocaa.intent.vip.center.single"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.movie.videospecial:
+        6c252dc com.tianci.movieplatform/com.ccos.cooui.homepage.news.NewsActivity filter a71d800
+          Action: "coocaa.intent.movie.videospecial"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.TV_SOURCE_RECALL:
+        8247fe5 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.TVSourceRecallJumpActivity filter 39d7a85
+          Action: "coocaa.intent.action.TV_SOURCE_RECALL"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.PREFERENCE_SELECT_PAGE:
+        6a06aba com.tianci.movieplatform/com.ccos.cooui.homepage.preferenceselect.PreferenceSelectActivity filter 969b132
+          Action: "coocaa.intent.action.PREFERENCE_SELECT_PAGE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.ELDER_SETTINGS:
+        8ae4d6b com.tianci.movieplatform/com.ccos.cooui.homepage.elder.settings.ElderSettingsActivity filter 2492839
+          Action: "coocaa.intent.action.ELDER_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.vip.center:
+        98fc0c8 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.SkyPayCenterActivity filter 726d92a
+          Action: "coocaa.intent.vip.center"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.player.activate:
+        1a23561 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.PlayActivateActivity filter 37ee215
+          Action: "coocaa.intent.player.activate"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.PERSONALCENTER:
+        85a7886 com.tianci.movieplatform/com.ccos.cooui.movieplatform.compat.PersonalCenterJumpActivity filter e4673e8
+          Action: "coocaa.intent.action.PERSONALCENTER"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.coocaa.push.BC.MSG:
+        ce25547 com.tianci.movieplatform/com.ccos.cooui.push.MsgPushBroadcastReceiver filter 33845a5
+          Action: "com.coocaa.push.BC.MSG"
+      com.coocaa.action.AIO_TEST_PLAY:
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+      com.coocaaa.ACTION.SERVER_HOST.CLEAR:
+        8ebc69d com.tianci.movieplatform/com.coocaa.server.v2.broadcast.UpdateServerReceiver filter 96e9746
+          Action: "com.coocaaa.ACTION.SERVER_HOST.CLEAR"
+      com.skyworth.broadcast.screensound.open:
+        d559712 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.HdmiRecallUiReceiver filter e67dc96
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.coocaa.action.BOOT_TEST"
+          mPriority=998, mOrder=0, mHasPartialTypes=false
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+        63be0e0 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.RefreshWhenAiBootReceiver filter a13cc04
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        3432f99 com.tianci.movieplatform/com.ccos.cooui.hdmirecall.runtime.RecallBootReceiver filter 925e86e
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.BOOT_TEST"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=999, mOrder=0, mHasPartialTypes=false
+        572125e com.tianci.movieplatform/com.coocaa.boostactive.receiver.AiStandbyReceiver filter c3fe92b
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.screensound.open"
+      android.net.conn.CONNECTIVITY_CHANGE:
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+      com.icntv.event.klog.off:
+        5dea63f com.tianci.movieplatform/com.icntv.event.track.receiver.KReceiver filter f843e34
+          Action: "com.icntv.event.klog.on"
+          Action: "com.icntv.event.klog.off"
+      com.coocaa.educate.CHILD_STATE:
+        a2e2b0c com.tianci.movieplatform/com.ccos.cooui.homepage.receiver.ChildHomeBroadcastReceiver filter eca56b3
+          Action: "com.coocaa.educate.CHILD_STATE"
+      android.bluetooth.headsetclient.profile.action.AG_CALL_CHANGED:
+        e0e2c55 com.tianci.movieplatform/com.coocaa.dflaunchsdk.bluetooth.PhoneStateReceiver filter c51ed07
+          Action: "android.bluetooth.headsetclient.extra.CALL"
+          Action: "android.bluetooth.headsetclient.profile.action.AG_CALL_CHANGED"
+      com.coocaa.message.delete:
+        c48f66a com.tianci.movieplatform/com.ccos.cooui.push.message.receiver.HomeMessageReceiver filter 6cc1d7a
+          Action: "com.coocaa.message_data_change_action"
+          Action: "com.coocaa.message.upgrade"
+          Action: "com.coocaa.message.delete"
+      coocaa.intent.action.voice.receiver:
+        621675b com.tianci.movieplatform/com.ccos.cooui.homepage.special.voice.VoiceReceiver filter 13d2c22
+          Action: "coocaa.intent.action.voice.receiver"
+      coocaa.intent.action.broadcast.thirdplayrecords:
+        518ebf8 com.tianci.movieplatform/com.ccos.cooui.history.receiver.ThirdPlayRecordsReceiver filter 509ab0f
+          Action: "coocaa.intent.action.broadcast.thirdplayrecords"
+          Action: "com.tv.history.secure.add"
+      com.coocaa.movieplatform.action.COMMON_ROUTER_BROADCAST:
+        d5238d1 com.tianci.movieplatform/com.coocaa.aios.component.router.broadcast.RouterBroadcastReceiver filter f8c9721
+          Action: "com.coocaa.movieplatform.action.COMMON_ROUTER_BROADCAST"
+      coocaa.intent.player.preload.plugin:
+        bf80f36 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayerPreloadBootReceiver filter ce6e258
+          Action: "coocaa.intent.player.preload.plugin"
+      com.coocaa.action.ACTIVE_MOVIE_INIT:
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+      com.coocaa.action.ACTIVE_TEST_PLAY_GW:
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+      com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE:
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+      android.bluetooth.headsetclient.extra.CALL:
+        e0e2c55 com.tianci.movieplatform/com.coocaa.dflaunchsdk.bluetooth.PhoneStateReceiver filter c51ed07
+          Action: "android.bluetooth.headsetclient.extra.CALL"
+          Action: "android.bluetooth.headsetclient.profile.action.AG_CALL_CHANGED"
+      com.skyworth.broadcast.standby.quick.suspend:
+        7051e37 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.STRStandbyReceiver filter f555fb1
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+        63be0e0 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.RefreshWhenAiBootReceiver filter a13cc04
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+      android.intent.action.BOOT_COMPLETED:
+        d559712 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.HdmiRecallUiReceiver filter e67dc96
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.coocaa.action.BOOT_TEST"
+          mPriority=998, mOrder=0, mHasPartialTypes=false
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+        63be0e0 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.RefreshWhenAiBootReceiver filter a13cc04
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        3432f99 com.tianci.movieplatform/com.ccos.cooui.hdmirecall.runtime.RecallBootReceiver filter 925e86e
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.BOOT_TEST"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=999, mOrder=0, mHasPartialTypes=false
+        d5238d1 com.tianci.movieplatform/com.coocaa.aios.component.router.broadcast.RouterBroadcastReceiver filter 2839188
+          Action: "android.intent.action.BOOT_COMPLETED"
+          mPriority=-600, mOrder=0, mHasPartialTypes=false
+      com.skyworth.broadcast.screensound.close:
+        d559712 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.HdmiRecallUiReceiver filter e67dc96
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.coocaa.action.BOOT_TEST"
+          mPriority=998, mOrder=0, mHasPartialTypes=false
+        b64fee3 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver filter 972d017
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+          Action: "com.coocaa.action.ACTIVE_TEST_PLAY_GW"
+          Action: "com.coocaa.action.ACTIVE_MOVIE_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.coocaa.intent.action.APP_STORE_MOVIE_ACTIVATE"
+        63be0e0 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.RefreshWhenAiBootReceiver filter a13cc04
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        572125e com.tianci.movieplatform/com.coocaa.boostactive.receiver.AiStandbyReceiver filter c3fe92b
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.screensound.open"
+      com.coocaa.action.SWITCH_SOURCE_OVER:
+        1eccfa4 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.SwitchSourceReceiver filter 6edbb3b
+          Action: "com.coocaa.action.SWITCH_SOURCE_OVER"
+      com.coocaa.action.BOOT_TEST:
+        d559712 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.HdmiRecallUiReceiver filter e67dc96
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.coocaa.action.BOOT_TEST"
+          mPriority=998, mOrder=0, mHasPartialTypes=false
+        3432f99 com.tianci.movieplatform/com.ccos.cooui.hdmirecall.runtime.RecallBootReceiver filter 925e86e
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.BOOT_TEST"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=999, mOrder=0, mHasPartialTypes=false
+      com.coocaa.action.AIO_HOME_INIT:
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+      com.icntv.event.klog.on:
+        5dea63f com.tianci.movieplatform/com.icntv.event.track.receiver.KReceiver filter f843e34
+          Action: "com.icntv.event.klog.on"
+          Action: "com.icntv.event.klog.off"
+      com.tv.favorite.secure.add:
+        5f0910d com.tianci.movieplatform/com.ccos.cooui.history.receiver.ThirdSubscribeReceiver filter 3d6979c
+          Action: "com.tv.favorite.secure.add"
+      com.coocaa.message_data_change_action:
+        c48f66a com.tianci.movieplatform/com.ccos.cooui.push.message.receiver.HomeMessageReceiver filter 6cc1d7a
+          Action: "com.coocaa.message_data_change_action"
+          Action: "com.coocaa.message.upgrade"
+          Action: "com.coocaa.message.delete"
+      coocaa.intent.action.CHANGE_HOME_MODE:
+        ade8c2 com.tianci.movieplatform/com.ccos.cooui.homepage.tabpage.ModeReceiver filter 1af45ed
+          Action: "coocaa.intent.action.CHANGE_HOME_MODE"
+      com.coocaa.action.SOURCE:
+        f0366d3 com.tianci.movieplatform/com.ccos.cooui.homepage.receiver.LaunchSourceReceiver filter 403a470
+          Action: "com.coocaa.action.SOURCE"
+      com.tv.history.secure.add:
+        518ebf8 com.tianci.movieplatform/com.ccos.cooui.history.receiver.ThirdPlayRecordsReceiver filter 509ab0f
+          Action: "coocaa.intent.action.broadcast.thirdplayrecords"
+          Action: "com.tv.history.secure.add"
+      com.coocaa.message.upgrade:
+        c48f66a com.tianci.movieplatform/com.ccos.cooui.push.message.receiver.HomeMessageReceiver filter 6cc1d7a
+          Action: "com.coocaa.message_data_change_action"
+          Action: "com.coocaa.message.upgrade"
+          Action: "com.coocaa.message.delete"
+      com.skyworth.broadcast.standby.quick.resume:
+        d559712 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.HdmiRecallUiReceiver filter e67dc96
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.coocaa.action.BOOT_TEST"
+          mPriority=998, mOrder=0, mHasPartialTypes=false
+        63be0e0 com.tianci.movieplatform/com.ccos.cooui.movieplatform.receiver.RefreshWhenAiBootReceiver filter a13cc04
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        e442174 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.AioBootReceiver filter 4753e9
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.AIO_TEST_PLAY"
+          Action: "com.coocaa.action.AIO_HOME_INIT"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.screensound.close"
+          Action: "com.skyworth.broadcast.standby.quick.suspend"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+        3432f99 com.tianci.movieplatform/com.ccos.cooui.hdmirecall.runtime.RecallBootReceiver filter 925e86e
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.coocaa.action.BOOT_TEST"
+          Action: "com.skyworth.broadcast.screensound.open"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          mPriority=999, mOrder=0, mHasPartialTypes=false
+
+Service Resolver Table:
+  Non-Data Actions:
+      coocaa.intent.action.POPUP_MESSAGE:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.aigc.softerminal.play:
+        fa23109 com.tianci.movieplatform/com.coocaa.softsignalsource.service.ExternalService filter df34272
+          Action: "coocaa.intent.aigc.softerminal.play"
+      coocaa.intent.action.MISSION_TEST_PROMPT:
+        8f5cf0e com.tianci.movieplatform/com.ccos.cooui.homepage.taskcenter.services.TaskCenterServices filter 89ccb3c
+          Action: "coocaa.intent.action.MISSION_SUBMIT"
+          Action: "coocaa.intent.action.MISSION_TEST_PROMPT"
+          Action: "coocaa.intent.action.MISSION_TEST_POPUP"
+      com.coocaa.aigc.home.signal.trigger:
+        fa23109 com.tianci.movieplatform/com.coocaa.softsignalsource.service.ExternalService filter bd1837d
+          Action: "com.coocaa.aigc.home.signal.trigger"
+      coocaa.intent.player.live:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.action.MISSION_SUBMIT:
+        8f5cf0e com.tianci.movieplatform/com.ccos.cooui.homepage.taskcenter.services.TaskCenterServices filter 89ccb3c
+          Action: "coocaa.intent.action.MISSION_SUBMIT"
+          Action: "coocaa.intent.action.MISSION_TEST_PROMPT"
+          Action: "coocaa.intent.action.MISSION_TEST_POPUP"
+      com.coocaa.aigc.home.voice_question_job:
+        2186f3c com.tianci.movieplatform/com.ccos.aios.voice.voice.receiver.VoiceJobIntentService filter 52945d4
+          Action: "com.coocaa.aigc.home.voice_question_job"
+      com.coocaa.intent.action.GRID_AIO_IPTV:
+        ab3d4c5 com.tianci.movieplatform/com.ccos.cooui.homepage.pageplugin.aio.GridAioServer filter d1700c5
+          Action: "com.coocaa.intent.action.GRID_AIO_IPTV"
+      coocaa.intent.action.POPUP_SUBMIT:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.movie.data.clear:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.action.DIALOG_INIT:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      com.coocaa.movieplatform.action.COMMON_ROUTER_SERVICE:
+        ec3ce1a com.tianci.movieplatform/com.coocaa.aios.component.router.service.RouterService filter b037c1f
+          Action: "com.coocaa.movieplatform.action.COMMON_ROUTER_SERVICE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.player.cmd:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.action.START_GREEN_DIALOG:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      com.tianci.movieplatform:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      com.coocaa.os.multimodel.client.check:
+        446dd4b com.tianci.movieplatform/com.ccos.cooui.child.VerifyService filter 70dcf27
+          Action: "com.coocaa.os.multimodel.client.check"
+      coocaa.intent.action.START_WEB_DIALOG:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.dialogbox.click_message:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.ad.sdk.proxy:
+        c9b4328 com.tianci.movieplatform/com.coocaa.adsdk.view.store.AdStoreService filter f477b6c
+          Action: "coocaa.intent.ad.sdk.proxy"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.action.HOME_PAGE_SERVICE:
+        581f841 com.tianci.movieplatform/com.ccos.cooui.movieplatform.service.HomePageService filter 8b3cb0e
+          Action: "com.coocaa.action.HOME_PAGE_SERVICE"
+      com.tianci.movieplatform.messenger:
+        540b1e6 com.tianci.movieplatform/com.blankj.utilcode.util.MessengerUtils$ServerService filter ac4adca
+          Action: "com.tianci.movieplatform.messenger"
+      coocaa.intent.action.voicerespond.service:
+        a40327 com.tianci.movieplatform/com.ccos.cooui.homepage.special.voice.voicecontrol.VoiceGlobeRespondService filter f6be94b
+          Action: "coocaa.intent.action.voicerespond.service"
+      coocaa.intent.action.AD_FULL_SCREEN:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.player.image:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.player.music:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.player.video:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.action.AD_POPUP_TEST:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coomanager.intent.action.VOICECONTROL:
+        5f569d4 com.tianci.movieplatform/com.ccos.cooui.homepage.special.voice.voicecontrol.VoiceControlService filter 2658a1a
+          Action: "coomanager.intent.action.VOICECONTROL"
+      coocaa.intent.action.AD_POPUP_UPDATE_TEST:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      android.accessibilityservice.AccessibilityService:
+        db4d77d com.tianci.movieplatform/com.coocaa.dialogbox.ListenerKeyDownService filter 2beeb40 permission android.permission.BIND_ACCESSIBILITY_SERVICE
+          Action: "android.accessibilityservice.AccessibilityService"
+      coocaa.intent.action.AD_POPUP_SUBMIT:
+        7f94210 com.tianci.movieplatform/com.coocaa.dialogbox.DialogBoxService filter a77da79
+          Action: "coocaa.intent.dialogbox.click_message"
+          Action: "coocaa.intent.action.POPUP_MESSAGE"
+          Action: "coocaa.intent.action.POPUP_SUBMIT"
+          Action: "coocaa.intent.action.AD_POPUP_SUBMIT"
+          Action: "coocaa.intent.action.DIALOG_INIT"
+          Action: "coocaa.intent.action.AD_FULL_SCREEN"
+          Action: "coocaa.intent.action.START_WEB_DIALOG"
+          Action: "coocaa.intent.action.START_GREEN_DIALOG"
+          Action: "coocaa.intent.action.AD_POPUP_TEST"
+          Action: "coocaa.intent.action.AD_POPUP_UPDATE_TEST"
+      coocaa.intent.service.passwordRedEnvelope:
+        7560672 com.tianci.movieplatform/com.ccos.cooui.movieplatform.service.PasswordRedEnvelopeService filter 73fe92f
+          Action: "coocaa.intent.service.passwordRedEnvelope"
+      coocaa.intent.movie.collect.clear:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      com.coocaa.os.idmanager.service:
+        3c3aac3 com.tianci.movieplatform/com.coocaa.os.idmanager.service.IdManagerService filter a92a535
+          Action: "com.coocaa.os.idmanager.service"
+      coocaa.intent.history.home.play:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      coocaa.intent.aigc.home.signal.playbychannel:
+        fa23109 com.tianci.movieplatform/com.coocaa.softsignalsource.service.ExternalService filter 4fe36c3
+          Action: "coocaa.intent.aigc.home.signal.playbychannel"
+      coocaa.intent.movie.history.clear:
+        8939d2f com.tianci.movieplatform/.service.MovieService filter d095f28
+          Action: "com.tianci.movieplatform"
+          Action: "coocaa.intent.history.home.play"
+          Action: "coocaa.intent.movie.history.clear"
+          Action: "coocaa.intent.movie.collect.clear"
+          Action: "coocaa.intent.movie.data.clear"
+          Action: "coocaa.intent.player.video"
+          Action: "coocaa.intent.player.live"
+          Action: "coocaa.intent.player.music"
+          Action: "coocaa.intent.player.image"
+          Action: "coocaa.intent.player.cmd"
+      com.coocaa.aigc.home.rootservice:
+        e294f40 com.tianci.movieplatform/com.coocaa.aigc.home.home.rootpage.HomeRootService filter 8ebe441
+          Action: "com.coocaa.aigc.home.rootservice"
+      com.coocaa.msgbox.movieplatform:
+        93c6e79 com.tianci.movieplatform/com.ccos.cooui.push.message.service.MessageService filter c2f13be
+          Action: "com.coocaa.msgbox.movieplatform"
+      coocaa.intent.action.MISSION_TEST_POPUP:
+        8f5cf0e com.tianci.movieplatform/com.ccos.cooui.homepage.taskcenter.services.TaskCenterServices filter 89ccb3c
+          Action: "coocaa.intent.action.MISSION_SUBMIT"
+          Action: "coocaa.intent.action.MISSION_TEST_PROMPT"
+          Action: "coocaa.intent.action.MISSION_TEST_POPUP"
+      coocaa.intent.movie.api:
+        2fa17be com.tianci.movieplatform/com.tianci.media.MediaApiService filter 7422de6
+          Action: "coocaa.intent.movie.api"
+          Category: "android.intent.category.DEFAULT"
+
+Permissions:
+  Permission [com.tianci.movieplatform.permission.WRITE_PROTOCOL] (2ac301f):
+    sourcePackage=com.tianci.movieplatform
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{f41f6c com.tianci.movieplatform.permission.WRITE_PROTOCOL}
+    packageSetting=PackageSetting{34e9550 com.tianci.movieplatform/1000}
+
+Registered ContentProviders:
+  com.tianci.movieplatform/com.coocaa.adsdk.view.helper.AdFileProvider:
+    Provider{30c7935 com.tianci.movieplatform/com.coocaa.adsdk.view.helper.AdFileProvider}
+  com.tianci.movieplatform/com.coocaa.sdk.protocol.ProtocolProvider:
+    Provider{d3bf1ca com.tianci.movieplatform/com.coocaa.sdk.protocol.ProtocolProvider}
+  com.tianci.movieplatform/androidx.startup.InitializationProvider:
+    Provider{26daf3b com.tianci.movieplatform/androidx.startup.InitializationProvider}
+  com.tianci.movieplatform/com.coocaa.softsignalsource.provider.SoftSignalSettingsProvider:
+    Provider{6b9c658 com.tianci.movieplatform/com.coocaa.softsignalsource.provider.SoftSignalSettingsProvider}
+  com.tianci.movieplatform/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider:
+    Provider{79873b1 com.tianci.movieplatform/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider}
+  com.tianci.movieplatform/com.blankj.utilcode.util.UtilsFileProvider:
+    Provider{b0f6096 com.tianci.movieplatform/com.blankj.utilcode.util.UtilsFileProvider}
+  com.tianci.movieplatform/com.coocaa.pathtracking.PathTrackingInitProvider:
+    Provider{efe0417 com.tianci.movieplatform/com.coocaa.pathtracking.PathTrackingInitProvider}
+  com.tianci.movieplatform/com.coocaa.os.idmanager.service.provider.SystemContentProvider:
+    Provider{830f004 com.tianci.movieplatform/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+  com.tianci.movieplatform/androidx.core.content.FileProvider:
+    Provider{d0f99ed com.tianci.movieplatform/androidx.core.content.FileProvider}
+  com.tianci.movieplatform/com.ccos.cooui.user.save.db.COOUIUserDataProvider:
+    Provider{ad8f022 com.tianci.movieplatform/com.ccos.cooui.user.save.db.COOUIUserDataProvider}
+  com.tianci.movieplatform/com.download.library.DownloadFileProvider:
+    Provider{3d4cab3 com.tianci.movieplatform/com.download.library.DownloadFileProvider}
+  com.tianci.movieplatform/com.therouter.InnerTheRouterContentProvider:
+    Provider{cf0870 com.tianci.movieplatform/com.therouter.InnerTheRouterContentProvider}
+
+ContentProvider Authorities:
+  [com.tianci.movieplatform.DownloadFileProvider]:
+    Provider{3d4cab3 com.tianci.movieplatform/com.download.library.DownloadFileProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.COOUIUserDataProvider]:
+    Provider{ad8f022 com.tianci.movieplatform/com.ccos.cooui.user.save.db.COOUIUserDataProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.therouter.TheRouteContentProvider]:
+    Provider{cf0870 com.tianci.movieplatform/com.therouter.InnerTheRouterContentProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.coocaa.softsignalsource.provider.SoftSignalSettingsProvider]:
+    Provider{6b9c658 com.tianci.movieplatform/com.coocaa.softsignalsource.provider.SoftSignalSettingsProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.utilcode.fileprovider]:
+    Provider{b0f6096 com.tianci.movieplatform/com.blankj.utilcode.util.UtilsFileProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.androidx-startup]:
+    Provider{26daf3b com.tianci.movieplatform/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.ProtocolProvider]:
+    Provider{d3bf1ca com.tianci.movieplatform/com.coocaa.sdk.protocol.ProtocolProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.pathtracking-init]:
+    Provider{efe0417 com.tianci.movieplatform/com.coocaa.pathtracking.PathTrackingInitProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.adFileProvider]:
+    Provider{30c7935 com.tianci.movieplatform/com.coocaa.adsdk.view.helper.AdFileProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.idmanager.service.provider]:
+    Provider{830f004 com.tianci.movieplatform/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.fileprovider]:
+    Provider{d0f99ed com.tianci.movieplatform/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+  [com.tianci.movieplatform.contentprovider.authority.dynamic]:
+    Provider{79873b1 com.tianci.movieplatform/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider}
+      applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+
+Key Set Manager:
+  [com.tianci.movieplatform]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.tianci.movieplatform] (34e9550):
+    userId=1000
+    sharedUser=SharedUserSetting{5d3bc6c android.uid.system/1000}
+    pkg=Package{ab9ec6e com.tianci.movieplatform}
+    codePath=/data/app/com.tianci.movieplatform-uA8YuoWMt4wZFnDgWIRwBQ==
+    resourcePath=/data/app/com.tianci.movieplatform-uA8YuoWMt4wZFnDgWIRwBQ==
+    legacyNativeLibraryDir=/data/app/com.tianci.movieplatform-uA8YuoWMt4wZFnDgWIRwBQ==/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=7950615 minSdk=17 targetSdk=23
+    versionName=V7.95.615(pub_2610131511)
+    splits=[base]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{358e7e9 com.tianci.movieplatform}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.movieplatform
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2026-11-02 14:59:28
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2026-11-02 14:59:32
+    installerPackageName=com.tianci.appstore
+    signatures=PackageSignatures{2475f0f version:2, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP LARGE_HEAP ]
+    declared permissions:
+      com.tianci.movieplatform.permission.WRITE_PROTOCOL: prot=signature, INSTALLED
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature
+    requested permissions:
+      com.coocaa.permission.PUBLIC_PROTOCOL
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.READ_CALL_LOG
+      android.permission.READ_PHONE_STATE
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.BROADCAST_PACKAGE_ADDED
+      android.permission.BROADCAST_PACKAGE_CHANGED
+      android.permission.BROADCAST_PACKAGE_INSTALL
+      android.permission.BROADCAST_PACKAGE_REPLACED
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+      android.permission.FOREGROUND_SERVICE
+      android.permission.ACCESS_BACKGROUND_LOCATION
+      android.permission.WAKE_LOCK
+      com.skyworth.angel.voice.permission.READ_AIOT_DEVICE_ID
+      android.permission.DELETE_CACHE_FILES
+      android.permission.CLEAR_APP_USER_DATA
+      android.permission.READ_EXTERNAL_STORAGE
+      com.coocaa.iptv.permission.ONE_KEY_LIVE_PLUGIN
+      android.permission.BIND_ACCESSIBILITY_SERVICE
+      android.permission.WRITE_SECURE_SETTINGS
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      com.tianci.user.permission.READ_CONTENT
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.SYSTEM_ALERT_WINDOW
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.REBOOT
+      android.permission.SHUTDOWN
+      android.permission.WRITE_SETTINGS
+      com.coocaa.musictv.PLAYER_STATE
+      android.permission.REPLACE_EXISTING_PACKAGE
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      com.coocaa.ad.okb.Read
+      com.coocaa.ad.sdktrack.Read
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.HDMI_CEC
+      android.permission.GET_TASKS
+      android.permission.ACCESS_DOWNLOAD_MANAGER
+      com.android.launcher.permission.READ_SETTINGS
+      com.android.launcher.permission.WRITE_SETTINGS
+      android.permission.PROCESS_OUTGOING_CALLS
+      android.permission.RESTART_PACKAGES
+      com.android.launcher.permission.INSTALL_SHORTCUT
+      android.media.VOLUME_CHANGED_ACTION
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=-4294966872 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      disabledComponents:
+        com.ccos.cooui.homepage.ad.front.AdActivity
+        com.coocaa.dialogbox.DialogBoxService
+        com.ccos.cooui.detail.PlayerActivateActivity
+        com.ccos.cooui.movieplatform.receiver.PlayActivateBootReceiver
+        com.bytedance.applog.migrate.MigrateDetectorActivity
+        com.ccos.cooui.movieplatform.receiver.SwitchBootSourceReceiver
+        com.ccos.cooui.movieplatform.compat.PlayActivateActivity
+
+Hidden system packages:
+  Package [com.tianci.movieplatform] (bf43b9c):
+    userId=1000
+    sharedUser=SharedUserSetting{5d3bc6c android.uid.system/1000}
+    pkg=Package{7cf19a5 com.tianci.movieplatform}
+    codePath=/system/app/SkyMovie
+    resourcePath=/system/app/SkyMovie
+    legacyNativeLibraryDir=/system/app/SkyMovie/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=7950531 minSdk=17 targetSdk=23
+    versionName=V7.95.531(pub_2604171833)
+    splits=[base]
+    apkSigningVersion=0
+    applicationInfo=ApplicationInfo{79c617a com.tianci.movieplatform}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.tianci.movieplatform
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{1a4dd2b version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    declared permissions:
+      com.tianci.movieplatform.permission.WRITE_PROTOCOL: prot=signature
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature
+    requested permissions:
+      com.coocaa.permission.PUBLIC_PROTOCOL
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.READ_CALL_LOG
+      android.permission.READ_PHONE_STATE
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.BROADCAST_PACKAGE_ADDED
+      android.permission.BROADCAST_PACKAGE_CHANGED
+      android.permission.BROADCAST_PACKAGE_INSTALL
+      android.permission.BROADCAST_PACKAGE_REPLACED
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+      android.permission.FOREGROUND_SERVICE
+      android.permission.ACCESS_BACKGROUND_LOCATION
+      android.permission.WAKE_LOCK
+      android.permission.DELETE_CACHE_FILES
+      android.permission.CLEAR_APP_USER_DATA
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.BIND_ACCESSIBILITY_SERVICE
+      android.permission.WRITE_SECURE_SETTINGS
+      coocaa.permission.ACCESS_SERVER_CONFIG
+      com.tianci.user.permission.READ_CONTENT
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.SYSTEM_ALERT_WINDOW
+      coocaa.permission.NOTIFICATION_SEND
+      coocaa.permission.NOTIFICATION_TOAST
+      coocaa.permission.NOTIFICATION_TOAST_AT_SCENE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.REBOOT
+      android.permission.SHUTDOWN
+      android.permission.WRITE_SETTINGS
+      com.coocaa.musictv.PLAYER_STATE
+      android.permission.REPLACE_EXISTING_PACKAGE
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.HDMI_CEC
+      android.permission.GET_TASKS
+      com.coocaa.ad.okb.Read
+      com.coocaa.ad.sdktrack.Read
+      android.permission.ACCESS_DOWNLOAD_MANAGER
+      com.android.launcher.permission.READ_SETTINGS
+      com.android.launcher.permission.WRITE_SETTINGS
+      android.permission.PROCESS_OUTGOING_CALLS
+      android.permission.RESTART_PACKAGES
+      com.android.launcher.permission.INSTALL_SHORTCUT
+      android.media.VOLUME_CHANGED_ACTION
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+
+Shared users:
+  SharedUser [android.uid.system] (5d3bc6c):
+    userId=1000
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[3002, 1023, 3003, 3001, 3007, 1004, 2002, 1007, 3006]
+      runtime permissions:
+        android.permission.READ_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true
+        android.permission.RECEIVE_WAP_PUSH: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.BODY_SENSORS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_MMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true
+        android.permission.ACCESS_COARSE_LOCATION: granted=true
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CAMERA: granted=true
+        android.permission.WRITE_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.USE_SIP: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CELL_BROADCASTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        com.android.voicemail.permission.ADD_VOICEMAIL: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.tianci.movieplatform]
+    path: /data/app/com.tianci.movieplatform-uA8YuoWMt4wZFnDgWIRwBQ==/base.apk
+      arm: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [com.tianci.movieplatform]
+    (No recorded stats)

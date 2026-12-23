@@ -1,0 +1,67 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        8f32a39 com.skyworth.tianciime/.MainActivity filter ab10339
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.view.InputMethod:
+        77c887e com.skyworth.tianciime/.service.TianciImms filter 4743f00 permission android.permission.BIND_INPUT_METHOD
+          Action: "android.view.InputMethod"
+
+Key Set Manager:
+  [com.skyworth.tianciime]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.skyworth.tianciime] (110b1df):
+    userId=10025
+    pkg=Package{bc7de2c com.skyworth.tianciime}
+    codePath=/system/app/SkyTianciIME
+    resourcePath=/system/app/SkyTianciIME
+    legacyNativeLibraryDir=/system/app/SkyTianciIME/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=3020025 minSdk=17 targetSdk=26
+    versionName=3.2.25
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{bd330f5 com.skyworth.tianciime}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.skyworth.tianciime
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{454ae8a version:3, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    requested permissions:
+      android.permission.CHANGE_CONFIGURATION
+    install permissions:
+      android.permission.CHANGE_CONFIGURATION: granted=true
+    User 0: ceDataInode=-4294966845 installed=true hidden=false suspended=false stopped=true notLaunched=false enabled=1 instant=false virtual=false
+      runtime permissions:
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.skyworth.tianciime]
+    path: /system/app/SkyTianciIME/SkyTianciIME.apk
+      arm: [status=quicken] [reason=first-boot]
+
+
+Compiler stats:
+  [com.skyworth.tianciime]
+    (No recorded stats)

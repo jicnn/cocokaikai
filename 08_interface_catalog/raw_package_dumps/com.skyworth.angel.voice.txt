@@ -1,0 +1,637 @@
+Activity Resolver Table:
+  Schemes:
+      sa902b58bc:
+        824533f com.skyworth.angel.voice/com.sensorsdata.analytics.android.sdk.dialog.SchemeActivity filter 25b5a9
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "sa902b58bc"
+
+  Non-Data Actions:
+      com.coocaa.intent.searchResult:
+        a8ed40c com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.searchResultPage.SearchResultActivity filter 2929efb
+          Action: "com.coocaa.intent.searchResult"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.child_picture:
+        b42155 com.skyworth.angel.voice/com.coocaa.aipicture.AiPictureActivity filter 6005b18
+          Action: "coocaa.intent.voice.child_picture"
+          Category: "android.intent.category.DEFAULT"
+      com.skyworth.angel.home.start:
+        b98476a com.skyworth.angel.voice/.home.main.VoiceMainActivity filter c616283
+          Action: "com.skyworth.angel.voiceskillcenter.start"
+          Action: "com.skyworth.angel.home.start"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.MOVIES_RECOMMEN_DATA:
+        b94e45b com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.recommenpage.RecommenActivity filter 9f6e82c
+          Action: "coocaa.intent.action.MOVIES_RECOMMEN_DATA"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.child_picture_gallery:
+        55b24f8 com.skyworth.angel.voice/com.coocaa.aipicture.gallery.AiPictureGalleryActivity filter 6784971
+          Action: "coocaa.intent.voice.child_picture_gallery"
+          Category: "android.intent.category.DEFAULT"
+      com.skyworth.setting.secondscreen.main.START:
+        ce27dd1 com.skyworth.angel.voice/com.skyworth.trpc.setting.SkyAtMainActivity filter efcc532
+          Action: "com.skyworth.setting.secondscreen.main.START"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        f6b7036 com.skyworth.angel.voice/.home.WelcomeActivity filter c1bee7
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "coocaa.intent.category.APP_NO_UNINSTALL"
+          Category: "android.intent.category.DEFAULT"
+      com.coocaa.intent.TEST_VOICE:
+        cb36b37 com.skyworth.angel.voice/com.skyworth.angel.coovoice.TestVoiceActivity filter 5a3c88a
+          Action: "com.coocaa.intent.TEST_VOICE"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.COO_MANAGER_FUNCTIONSETTINGS:
+        69998a4 com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.home.FunctionSettingsActivity filter 5cd0c00
+          Action: "coocaa.intent.action.COO_MANAGER_FUNCTIONSETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.MOVIES_RECOMMEN_DATAV2:
+        ec0260d com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.recommenpagev2.RecommenActivityV2 filter 6e672f5
+          Action: "coocaa.intent.action.MOVIES_RECOMMEN_DATAV2"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.COO_MANAGER_SETTINGS:
+        e7659c2 com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.home.SettingsActivity filter 9f64c39
+          Action: "coocaa.intent.action.COO_MANAGER_SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.tell_story_setting:
+        5c983d3 com.skyworth.angel.voice/.picturebook.settings.StorySettingsActivity filter e2ff273
+          Action: "coocaa.intent.voice.tell_story_setting"
+          Category: "android.intent.category.DEFAULT"
+      com.skyworth.angel.voiceskillcenter.start:
+        b98476a com.skyworth.angel.voice/.home.main.VoiceMainActivity filter c616283
+          Action: "com.skyworth.angel.voiceskillcenter.start"
+          Action: "com.skyworth.angel.home.start"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.COO_MANAGER_DIALECTSETTINGS:
+        5299b10 com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.home.DialectSettingsActivity filter 1cda3df
+          Action: "coocaa.intent.action.COO_MANAGER_DIALECTSETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.picture_book_my:
+        e561609 com.skyworth.angel.voice/.picturebook.my.MyBooksActivity filter 80cdee2
+          Action: "coocaa.intent.voice.picture_book_my"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.tell_story_player_v2:
+        954500e com.skyworth.angel.voice/.picturebook.listenstory.ListenStoryActivity filter 5fde356
+          Action: "coocaa.intent.voice.tell_story_player_v2"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.picture_book_library:
+        21e8a2f com.skyworth.angel.voice/.picturebook.street.BookStreetActivity filter 2e22fd7
+          Action: "coocaa.intent.voice.picture_book_library"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.action.COO_MANAGER_VIRTUALSETTINGS:
+        475583c com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.home.VirtualSettingsActivity filter 62e027e
+          Action: "coocaa.intent.action.COO_MANAGER_VIRTUALSETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.picture_book_square:
+        14109c5 com.skyworth.angel.voice/.picturebook.square.BookSquareActivity filter 7770bad
+          Action: "coocaa.intent.voice.picture_book_square"
+          Category: "android.intent.category.DEFAULT"
+      com.skyworth.ai.ourex.diagnose.homedetect.HomeDetectActivity:
+        d095f1a com.skyworth.angel.voice/com.skyworth.ai.ourex.diagnose.homedetect.HomeDetectActivity filter e3b7530
+          Action: "com.skyworth.ai.ourex.diagnose.homedetect.HomeDetectActivity"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.image_show:
+        139a4b com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.imagepage.ImageShowActivity filter 852da94
+          Action: "coocaa.intent.voice.image_show"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.tell_story_player:
+        25dbc28 com.skyworth.angel.voice/com.skyworth.angel.coovoice.page.listenstory.ListenSoundActivity filter c58593d
+          Action: "coocaa.intent.voice.tell_story_player"
+          Category: "android.intent.category.DEFAULT"
+      coocaa.intent.voice.picture_book_collected:
+        2d7d41 com.skyworth.angel.voice/.picturebook.collect.CollectedBooksActivity filter c2c10c4
+          Action: "coocaa.intent.voice.picture_book_collected"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.coocaaa.ACTION.SERVER_HOST.CLEAR:
+        ce52e6 com.skyworth.angel.voice/com.coocaa.server.v2.broadcast.UpdateServerReceiver filter a1504a6
+          Action: "com.coocaaa.ACTION.SERVER_HOST.CLEAR"
+      android.net.conn.CONNECTIVITY_CHANGE:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      com.android.sky.SendHotKey:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      android.intent.action.LOCKED_BOOT_COMPLETED:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      coomanager.receiver.action.SEARCH_REPLY:
+        7e672d4 com.skyworth.angel.voice/com.skyworth.angel.coovoice.receiver.VoiceReplyReceiver filter 1fcde01
+          Action: "coomanager.receiver.action.SEARCH_REPLY"
+      android.intent.action.BOOT_COMPLETED.TC:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      com.skyworth.smarthotel.action.device.report:
+        813ac7d com.skyworth.angel.voice/.receiver.SmartHotelReceiver filter d2c5d0b
+          Action: "com.skyworth.smarthotel.action.device.report"
+      android.intent.action.BOOT_COMPLETED:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      setting.disable.angel.voice.service:
+        49cb772 com.skyworth.angel.voice/.receiver.PmDisableReceiver filter 1bf27e8
+          Action: "setting.disable.angel.voice.service"
+      com.skyworth.broadcast.standby.quick.resume:
+        8ff9027 com.skyworth.angel.voice/.receiver.SkyLafiteBootCompleteReceiver filter f5474da
+          Action: "android.intent.action.BOOT_COMPLETED.TC"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+          Action: "com.skyworth.broadcast.standby.quick.resume"
+          Action: "com.android.sky.SendHotKey"
+          Action: "android.net.conn.CONNECTIVITY_CHANGE"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.skyworth.angel.service.start:
+        acb07c3 com.skyworth.angel.voice/.service.AngelService filter 11fae93
+          Action: "com.skyworth.angel.service.start"
+          Action: "com.skyworth.srtnj.action.start.skylafiteservice"
+      com.skyworth.angel.voice.service.start:
+        8a1e840 com.skyworth.angel.voice/.service.VoiceService filter a604ed0
+          Action: "com.skyworth.angel.voice.service.start"
+      com.skyworth.angel.voice.moorgeniot.action:
+        3339379 com.skyworth.angel.voice/com.skyworth.angel.coovoice.iot.IotRegisterService filter 5737782
+          Action: "com.skyworth.angel.voice.moorgeniot.action"
+      com.coocaa.fullvoicesdk.ourexservice.START:
+        c7ad8be com.skyworth.angel.voice/com.coocaa.fullvoicesdk.OurexService filter 28ca0ef
+          Action: "com.coocaa.fullvoicesdk.ourexservice.START"
+      com.skyworth.angel.voice.service.HotelService.action:
+        f4c5d1f com.skyworth.angel.voice/.service.HotelService filter 46589ce
+          Action: "com.skyworth.angel.voice.service.HotelService.action"
+      com.skyworth.srtnj.action.start.skylafiteservice:
+        acb07c3 com.skyworth.angel.voice/.service.AngelService filter 11fae93
+          Action: "com.skyworth.angel.service.start"
+          Action: "com.skyworth.srtnj.action.start.skylafiteservice"
+      com.baidu.action.mqreport.service:
+        cdd486c com.skyworth.angel.voice/com.baidu.reportlib.channel.service.MqReportService filter d97de85
+          Action: "com.baidu.action.mqreport.service"
+      com.coocaa.push.PUSH:
+        5d0ee35 com.skyworth.angel.voice/.push.PushManagerService filter 7e51ec9
+          Action: "com.coocaa.push.PUSH"
+      com.coocaa.os.idmanager.service:
+        487c2ca com.skyworth.angel.voice/com.coocaa.os.idmanager.service.IdManagerService filter 6c387fc
+          Action: "com.coocaa.os.idmanager.service"
+
+Permissions:
+  Permission [com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT] (d63ac3b):
+    sourcePackage=com.skyworth.angel.voice
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{28c7f58 com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT}
+    packageSetting=PackageSetting{b55379b com.skyworth.angel.voice/1000}
+
+Permissions:
+  Permission [com.skyworth.angel.voice.permission.WRITE_PROTOCOL] (aaf38b1):
+    sourcePackage=com.skyworth.angel.voice
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{9c74196 com.skyworth.angel.voice.permission.WRITE_PROTOCOL}
+    packageSetting=PackageSetting{b55379b com.skyworth.angel.voice/1000}
+
+Registered ContentProviders:
+  com.skyworth.angel.voice/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider:
+    Provider{fd6d117 com.skyworth.angel.voice/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider}
+  com.skyworth.angel.voice/com.coocaa.os.idmanager.service.provider.SystemContentProvider:
+    Provider{f63904 com.skyworth.angel.voice/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+  com.skyworth.angel.voice/.provider.VoiceProvider:
+    Provider{b4daeed com.skyworth.angel.voice/.provider.VoiceProvider}
+  com.skyworth.angel.voice/.database.sphelp.SPContentProvider:
+    Provider{3ade122 com.skyworth.angel.voice/.database.sphelp.SPContentProvider}
+  com.skyworth.angel.voice/.alarmclock.database.AlarmContentProvider:
+    Provider{ded67b3 com.skyworth.angel.voice/.alarmclock.database.AlarmContentProvider}
+  com.skyworth.angel.voice/com.download.library.DownloadFileProvider:
+    Provider{b1fe170 com.skyworth.angel.voice/com.download.library.DownloadFileProvider}
+  com.skyworth.angel.voice/com.coocaa.sdk.protocol.ProtocolProvider:
+    Provider{fe34ce9 com.skyworth.angel.voice/com.coocaa.sdk.protocol.ProtocolProvider}
+  com.skyworth.angel.voice/androidx.startup.InitializationProvider:
+    Provider{a6ced6e com.skyworth.angel.voice/androidx.startup.InitializationProvider}
+  com.skyworth.angel.voice/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider:
+    Provider{1cccc0f com.skyworth.angel.voice/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider}
+
+ContentProvider Authorities:
+  [com.skyworth.angel.voice.contentprovider.authority.dynamic]:
+    Provider{1cccc0f com.skyworth.angel.voice/com.tencent.shadow.core.runtime.container.PluginContainerContentProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.commonprovider]:
+    Provider{b4daeed com.skyworth.angel.voice/.provider.VoiceProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.alarmprovider]:
+    Provider{ded67b3 com.skyworth.angel.voice/.alarmclock.database.AlarmContentProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.idmanager.service.provider]:
+    Provider{f63904 com.skyworth.angel.voice/com.coocaa.os.idmanager.service.provider.SystemContentProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.SensorsDataContentProvider]:
+    Provider{fd6d117 com.skyworth.angel.voice/com.sensorsdata.analytics.android.sdk.data.SensorsDataContentProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.sphelper]:
+    Provider{3ade122 com.skyworth.angel.voice/.database.sphelp.SPContentProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.DownloadFileProvider]:
+    Provider{b1fe170 com.skyworth.angel.voice/com.download.library.DownloadFileProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.androidx-startup]:
+    Provider{a6ced6e com.skyworth.angel.voice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+  [com.skyworth.angel.voice.ProtocolProvider]:
+    Provider{fe34ce9 com.skyworth.angel.voice/com.coocaa.sdk.protocol.ProtocolProvider}
+      applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+
+Key Set Manager:
+  [com.skyworth.angel.voice]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.skyworth.angel.voice] (b55379b):
+    userId=1000
+    sharedUser=SharedUserSetting{5d3bc6c android.uid.system/1000}
+    pkg=Package{31acea5 com.skyworth.angel.voice}
+    codePath=/system/app/SkyAngelVoice
+    resourcePath=/system/app/SkyAngelVoice
+    legacyNativeLibraryDir=/system/app/SkyAngelVoice/lib
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    versionCode=212090820 minSdk=19 targetSdk=26
+    versionName=2.1.2.090820[Core]
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{cf9a49c com.skyworth.angel.voice}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION DIRECT_BOOT_AWARE PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/com.skyworth.angel.voice
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.boot.jar
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{5fe727a version:3, signatures:[569bd897], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      com.skyworth.angel.voice.permission.WRITE_PROTOCOL: prot=signature, INSTALLED
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.DELETE_PACKAGES
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.RECORD_AUDIO
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.WAKE_LOCK
+      android.permission.SYSTEM_ALERT_WINDOW
+      avenger.permission.READ_PROVIDERS
+      avenger.permission.WRITE_PROVIDERS
+      android.permission.INSTALL_PACKAGE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.FOREGROUND_SERVICE
+      com.coocaa.teenmode.permission.READ_BLACKLIST_PROVIDER
+      com.coocaa.permission.CONTROL_CENTER
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT
+      com.coocaa.permission.PUBLIC_PROTOCOL
+      android.permission.MEDIA_CONTENT_CONTROL
+      coocaa.permission.ACCESS_LOCATION
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.GET_TASKS
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.REPLACE_EXISTING_PACKAGE
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.READ_PHONE_STATE
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=-4294966964 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=3 instant=false virtual=false
+      lastDisabledCaller: shell:1000
+
+Shared users:
+  SharedUser [android.uid.system] (5d3bc6c):
+    userId=1000
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RECOVERY: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      com.tianci.de.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.cn.customview.permissions.MY_BROADCAST: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.CHANGE_COMPONENT_ENABLED_STATE: granted=true
+      android.permission.NFC: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.PERSISTENT_ACTIVITY: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.SUBSCRIBED_FEEDS_READ: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      com.android.launcher.permission.UNINSTALL_SHORTCUT: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.SUBSCRIBED_FEEDS_WRITE: granted=true
+      android.permission.AUTHENTICATE_ACCOUNTS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.TRANSMIT_IR: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      com.android.browser.permission.READ_HISTORY_BOOKMARKS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      com.coocaa.os.idmanager.permission.READ_WRITE_CONTENT: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.WRITE_SOCIAL_STREAM: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.WRITE_PROFILE: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.DIAGNOSTIC: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.skyworth.quickcenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SMS: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.INTERNAL_DELETE_CACHE_FILES: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      com.coocaa.ad.sdktrack.Read: granted=true
+      com.android.browser.permission.WRITE_HISTORY_BOOKMARKS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.CAPTURE_VIDEO_OUTPUT: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.BIND_ACCESSIBILITY_SERVICE: granted=true
+      android.permission.HDMI_CEC: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      com.coocaa.os.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.READ_SOCIAL_STREAM: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[3002, 1023, 3003, 3001, 3007, 1004, 2002, 1007, 3006]
+      runtime permissions:
+        android.permission.READ_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true
+        android.permission.RECEIVE_WAP_PUSH: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.BODY_SENSORS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_MMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true
+        android.permission.ACCESS_COARSE_LOCATION: granted=true
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CAMERA: granted=true
+        android.permission.WRITE_CALENDAR: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.USE_SIP: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CELL_BROADCASTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        com.android.voicemail.permission.ADD_VOICEMAIL: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=3
+  User 0:
+    seq=2, package=com.coocaa.teampresent
+
+
+Dexopt state:
+  [com.skyworth.angel.voice]
+    path: /system/app/SkyAngelVoice/SkyAngelVoice.apk
+      arm: [status=quicken] [reason=first-boot]
+
+
+Compiler stats:
+  [com.skyworth.angel.voice]
+    (No recorded stats)
